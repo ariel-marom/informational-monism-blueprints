@@ -3,6 +3,8 @@
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher
 ORCID: [0009-0003-1095-9530](https://orcid.org/0009-0003-1095-9530) · Academia: [ariel.academia.edu/ArielMarom](https://ariel.academia.edu/ArielMarom) · LinkedIn: [Ariel Marom](https://www.linkedin.com/in/ariel-marom-1612a510/)
 
+**DOI (complete corpus):** [10.5281/zenodo.25089263](https://doi.org/10.5281/zenodo.25089263)
+
 The foundational works of the Theory of Informational Monism (AM-IM-BP). Thirty-two slots; slots 21, 22, 23 and 31 are reserved. The integral monographs built on these works are in [IM Monographs](https://github.com/ariel-marom/informational-monism-monographs).
 
 ## Archive Table of Contents
