@@ -17,12 +17,12 @@ The foundational works of the Theory of Informational Monism (AM-IM-BP). Thirty-
 | 06 | AM-IM-BP-06 | [The Holographic Monad: Boundary Agency, Quantum Measurement, Emergent Spacetime](AM-IM-BP-06-The_Holographic_Monad.md) | 1.1 | A boundary-centred ontology joining the holographic emergence of spacetime with a disciplined interpretation of quantum measurement. |
 | 07 | AM-IM-BP-07 | [Strings, Holography, and the Multiverse](AM-IM-BP-07-Strings_Holography_and_Multiverse.md) | 1.0 | What Informational Monism takes from string theory, holography and multiverse proposals, and what it refuses. |
 | 08 | AM-IM-BP-08 | [Quantum Geometry and Quantum Gravity](AM-IM-BP-08-Quantum_Geometry_and_Quantum_Gravity.md) | 1.0 | Quantum geometry and quantum gravity, beginning from what physics actually establishes about quantising gravity. |
-| 09 | AM-IM-BP-09 | [Toward the Full Theory of Informational Monism](AM-IM-BP-09-Toward_the_Full_Theory_of_Informational_Monism.md) | 1.0 | *Pending upload* |
-| 10 | AM-IM-BP-10 | [The Genealogy of Informational Monism](AM-IM-BP-10-Genealogy_of_Informational_Monism.md) | 1.0 | *Pending upload* |
-| 11 | AM-IM-BP-11 | [Fields, Geometry and the Ground of Space in IM](AM-IM-BP-11-Nature_of_Space.md) | 1.0 | *Pending upload* |
-| 12 | AM-IM-BP-12 | [The Nature of Time: Trialogue of Science, Philosophy, and Religion](AM-IM-BP-12-Nature_of_Time.md) | 1.0 | *Pending upload* |
-| 13 | AM-IM-BP-13 | [The Mission of Light](AM-IM-BP-13-Nature_of_Light.md) | 1.0 | *Pending upload* |
-| 14 | AM-IM-BP-14 | [Energy and Gravity in Informational Monism](AM-IM-BP-14-Nature_of_Energy_and_Gravity.md) | 1.0 | *Pending upload* |
+| 09 | AM-IM-BP-09 | [Toward the Full Theory of Informational Monism](AM-IM-BP-09-Toward_the_Full_Theory_of_Informational_Monism.md) | 1.0 | States the definite connections IM proposes between geometry, experience and meaning, as the programme for its two monographs. |
+| 10 | AM-IM-BP-10 | [The Genealogy of Informational Monism](AM-IM-BP-10-Genealogy_of_Informational_Monism.md) | 1.0 | Where the questions of Informational Monism came from: its lineage from neutral monism to the informational turn. |
+| 11 | AM-IM-BP-11 | [Fields, Geometry and the Ground of Space in IM](AM-IM-BP-11-Nature_of_Space.md) | 1.0 | What a field is in a theory that builds spatial relation from relational nodes rather than presupposing points of a manifold. |
+| 12 | AM-IM-BP-12 | [The Nature of Time: Trialogue of Science, Philosophy, and Religion](AM-IM-BP-12-Nature_of_Time.md) | 1.0 | Time examined across the natural sciences, philosophy and the theological traditions, as a trialogue of the three (the same work as Monograph VII). |
+| 13 | AM-IM-BP-13 | [The Mission of Light](AM-IM-BP-13-Nature_of_Light.md) | 1.0 | The criterion of Light separated into the five offices the word carries in the corpus, so that each can be assessed on its own. |
+| 14 | AM-IM-BP-14 | [Energy and Gravity in Informational Monism](AM-IM-BP-14-Nature_of_Energy_and_Gravity.md) | 1.0 | What energy and gravitation are if Information is ontologically primary, answered in two parts. |
 | 15 | AM-IM-BP-15 | [The Periodic Architecture of Matter](AM-IM-BP-15-Periodic_Architecture_of_Matter.md) | 1.0 | *Pending upload* |
 | 16 | AM-IM-BP-16 | [The Cosmic Architecture of Matter](AM-IM-BP-16-Cosmic_Architecture_of_Matter.md) | 1.0 | *Pending upload* |
 | 17 | AM-IM-BP-17 | [IM in Cosmological and Astrophysical Contexts: Causal Rendering, Black Hole Cybernetics, Fractal Monad Transit](AM-IM-BP-17-Causal_Rendering_Cosmic_Expansion.md) | 2.0 | *Pending upload* |
