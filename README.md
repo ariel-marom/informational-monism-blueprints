@@ -23,12 +23,12 @@ The foundational works of the Theory of Informational Monism (AM-IM-BP). Thirty-
 | 12 | AM-IM-BP-12 | [The Nature of Time: Trialogue of Science, Philosophy, and Religion](AM-IM-BP-12-Nature_of_Time.md) | 1.0 | Time examined across the natural sciences, philosophy and the theological traditions, as a trialogue of the three (the same work as Monograph VII). |
 | 13 | AM-IM-BP-13 | [The Mission of Light](AM-IM-BP-13-Nature_of_Light.md) | 1.0 | The criterion of Light separated into the five offices the word carries in the corpus, so that each can be assessed on its own. |
 | 14 | AM-IM-BP-14 | [Energy and Gravity in Informational Monism](AM-IM-BP-14-Nature_of_Energy_and_Gravity.md) | 1.0 | What energy and gravitation are if Information is ontologically primary, answered in two parts. |
-| 15 | AM-IM-BP-15 | [The Periodic Architecture of Matter](AM-IM-BP-15-Periodic_Architecture_of_Matter.md) | 1.0 | *Pending upload* |
-| 16 | AM-IM-BP-16 | [The Cosmic Architecture of Matter](AM-IM-BP-16-Cosmic_Architecture_of_Matter.md) | 1.0 | *Pending upload* |
-| 17 | AM-IM-BP-17 | [IM in Cosmological and Astrophysical Contexts: Causal Rendering, Black Hole Cybernetics, Fractal Monad Transit](AM-IM-BP-17-Causal_Rendering_Cosmic_Expansion.md) | 2.0 | *Pending upload* |
-| 18 | AM-IM-BP-18 | [Mind and Memory: Criteria, Ladder and Scale](AM-IM-BP-18-Mind_and_Memory.md) | 1.0 | *Pending upload* |
+| 15 | AM-IM-BP-15 | [The Periodic Architecture of Matter](AM-IM-BP-15-Periodic_Architecture_of_Matter.md) | 1.0 | Why matter comes in kinds, building on the corpus's accounts of relation, succession, accessibility and efficacy. |
+| 16 | AM-IM-BP-16 | [The Cosmic Architecture of Matter](AM-IM-BP-16-Cosmic_Architecture_of_Matter.md) | 1.0 | How matter becomes organised into persistent cosmic wholes, and how those wholes stand within a living and directive architecture. |
+| 17 | AM-IM-BP-17 | [IM in Cosmological and Astrophysical Contexts: Causal Rendering, Black Hole Cybernetics, Fractal Monad Transit](AM-IM-BP-17-Causal_Rendering_Cosmic_Expansion.md) | 2.0 | Applied naturphilosophical readings of the Hubble tension and the black-hole information paradox, advancing no rival physical mechanism. |
+| 18 | AM-IM-BP-18 | [Mind and Memory: Criteria, Ladder and Scale](AM-IM-BP-18-Mind_and_Memory.md) | 1.0 | Memory and mind across four domains, with claims usually stated in a form that cannot lose recast as criteria, a ladder and a scale. |
 | 19 | AM-IM-BP-19 | [Compacted Code and Cosmic Alchemy: Electromagnetism, Nuclear Forces, Stellar Nucleosynthesis](AM-IM-BP-19-Forces_and_Nucleosynthesis.md) | 1.0 | *Pending upload* |
-| 20 | AM-IM-BP-20 | [IM: An Encyclopaedic Note on the Theory and Its Foundational Corpus](AM-IM-BP-20-Encyclopaedic_Note_on_Theory.md) | 1.0 | *Pending upload* |
+| 20 | AM-IM-BP-20 | [IM: An Encyclopaedic Note on the Theory and Its Foundational Corpus](AM-IM-BP-20-Encyclopaedic_Note_on_Theory.md) | 1.0 | An encyclopaedic, expository summary of the theory and its foundational corpus, and the entry point to it. |
 | 21 | AM-IM-BP-21 | *Reserved* | — | — |
 | 22 | AM-IM-BP-22 | *Reserved* | — | — |
 | 23 | AM-IM-BP-23 | *Reserved* | — | — |
