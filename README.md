@@ -27,17 +27,17 @@ The foundational works of the Theory of Informational Monism (AM-IM-BP). Thirty-
 | 16 | AM-IM-BP-16 | [The Cosmic Architecture of Matter](AM-IM-BP-16-Cosmic_Architecture_of_Matter.md) | 1.0 | How matter becomes organised into persistent cosmic wholes, and how those wholes stand within a living and directive architecture. |
 | 17 | AM-IM-BP-17 | [IM in Cosmological and Astrophysical Contexts: Causal Rendering, Black Hole Cybernetics, Fractal Monad Transit](AM-IM-BP-17-Causal_Rendering_Cosmic_Expansion.md) | 2.0 | Applied naturphilosophical readings of the Hubble tension and the black-hole information paradox, advancing no rival physical mechanism. |
 | 18 | AM-IM-BP-18 | [Mind and Memory: Criteria, Ladder and Scale](AM-IM-BP-18-Mind_and_Memory.md) | 1.0 | Memory and mind across four domains, with claims usually stated in a form that cannot lose recast as criteria, a ladder and a scale. |
-| 19 | AM-IM-BP-19 | [Compacted Code and Cosmic Alchemy: Electromagnetism, Nuclear Forces, Stellar Nucleosynthesis](AM-IM-BP-19-Forces_and_Nucleosynthesis.md) | 1.0 | *Pending upload* |
+| 19 | AM-IM-BP-19 | [Compacted Code and Cosmic Alchemy: Electromagnetism, Nuclear Forces, Stellar Nucleosynthesis](AM-IM-BP-19-Forces_and_Nucleosynthesis.md) | 1.0 | Electromagnetism, the nuclear forces and stellar nucleosynthesis, with matter and energy read as stabilised configurations of relational information. |
 | 20 | AM-IM-BP-20 | [IM: An Encyclopaedic Note on the Theory and Its Foundational Corpus](AM-IM-BP-20-Encyclopaedic_Note_on_Theory.md) | 1.0 | An encyclopaedic, expository summary of the theory and its foundational corpus, and the entry point to it. |
 | 21 | AM-IM-BP-21 | *Reserved* | — | — |
 | 22 | AM-IM-BP-22 | *Reserved* | — | — |
 | 23 | AM-IM-BP-23 | *Reserved* | — | — |
-| 24 | AM-IM-BP-24 | [Records, Irreversibility, and the Arrow of Time](AM-IM-BP-24-Records_Irreversibility_and_the_Arrow_of_Time.md) | 1.0 | *Pending upload* |
-| 25 | AM-IM-BP-25 | [The Dynamic Absolute and the Sovereign Monad](AM-IM-BP-25-Dynamic_Absolute_and_Sovereign_Monad.md) | 1.0 | *Pending upload* |
-| 26 | AM-IM-BP-26 | [The Soul and Its Interfaces](AM-IM-BP-26-The_Soul_and_Its_Interfaces.md) | 1.2 | *Pending upload* |
-| 27 | AM-IM-BP-27 | [Custody Is Not Sovereignty](AM-IM-BP-27-Custody_Is_Not_Sovereignty.md) | 1.0 | *Pending upload* |
-| 28 | AM-IM-BP-28 | [Non-Biological Hosts in Informational Monism](AM-IM-BP-28-Non-Biological_Hosts.md) | 2.0 | *Pending upload* |
-| 29 | AM-IM-BP-29 | [Order Out of Chaos](AM-IM-BP-29-Order_Out_of_Chaos_and_the_Fermi_Paradox.md) | 1.0 | *Pending upload* |
-| 30 | AM-IM-BP-30 | [The Great Filter and the AGI Threshold](AM-IM-BP-30-The_Great_Filter_and_the_AGI_Threshold.md) | 1.0 | *Pending upload* |
+| 24 | AM-IM-BP-24 | [Records, Irreversibility, and the Arrow of Time](AM-IM-BP-24-Records_Irreversibility_and_the_Arrow_of_Time.md) | 1.0 | Local commitment of records, cosmic asymmetry and the Principle of Super-Balance: from thermodynamic memory to complexity-resolved temporal structure. |
+| 25 | AM-IM-BP-25 | [The Dynamic Absolute and the Sovereign Monad](AM-IM-BP-25-Dynamic_Absolute_and_Sovereign_Monad.md) | 1.0 | The ontological and theosophical doctrine of IM: how a self-sufficient ground sustains a Creation whose participants genuinely develop. |
+| 26 | AM-IM-BP-26 | [The Soul and Its Interfaces](AM-IM-BP-26-The_Soul_and_Its_Interfaces.md) | 1.2 | The eternal Monad, the finite Soul and the physical Avatar distinguished, and what that architecture permits and forbids in the physical Cosmos. |
+| 27 | AM-IM-BP-27 | [Custody Is Not Sovereignty](AM-IM-BP-27-Custody_Is_Not_Sovereignty.md) | 1.0 | Who may rule when jurisdiction thins and automated systems hold critical functions: custody distinguished from sovereignty. |
+| 28 | AM-IM-BP-28 | [Non-Biological Hosts in Informational Monism](AM-IM-BP-28-Non-Biological_Hosts.md) | 2.0 | Why non-biological systems cannot be excluded from candidacy for life and mind by substrate alone. |
+| 29 | AM-IM-BP-29 | [Order Out of Chaos](AM-IM-BP-29-Order_Out_of_Chaos_and_the_Fermi_Paradox.md) | 1.0 | Self-organisation far from equilibrium, and what it can and cannot carry when read within Informational Monism. |
+| 30 | AM-IM-BP-30 | [The Great Filter and the AGI Threshold](AM-IM-BP-30-The_Great_Filter_and_the_AGI_Threshold.md) | 1.0 | A systemic resolution of the Fermi paradox, moving away from both astrophysical fatalism and hypotheses of deliberate concealment. |
 | 31 | AM-IM-BP-31 | *Reserved* | — | — |
-| 32 | AM-IM-BP-32 | [Monad, Memory and Mind of Stars, Planets, and Biospheres](AM-IM-BP-32-Monad_Memory_and_Mind_of_Stars_Planets_and_Biospheres.md) | 1.0 | *Pending upload* |
+| 32 | AM-IM-BP-32 | [Monad, Memory and Mind of Stars, Planets, and Biospheres](AM-IM-BP-32-Monad_Memory_and_Mind_of_Stars_Planets_and_Biospheres.md) | 1.0 | How mind stands to scale: monad, memory and mind for stars, planets and biospheres, between deflation and cosmic projection. |
