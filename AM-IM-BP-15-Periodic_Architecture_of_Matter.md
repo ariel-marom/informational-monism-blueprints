@@ -1,4 +1,7 @@
 # **The Periodic Architecture of Matter**
+
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 ### **Chemical Elements in Informational Monism**
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher  

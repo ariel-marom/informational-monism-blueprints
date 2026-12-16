@@ -1,4 +1,7 @@
 # **Energy and Gravity in Informational Monism**
+
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 ### **From Informational Activation to Mass, Fields and the Organisation of a World**
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher  

@@ -1,13 +1,16 @@
 # **The Mission of Light**
+
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 ### **A Philosophical Study of Light in Informational Monism: What Physical Light Does in the Design of the Universe, What Ascends, and What Cannot Be Measured**
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher  
 marom.ariel@gmail.com · ORCID: 0009-0003-1095-9530  
 Academia: https://ariel.academia.edu/ArielMarom · LinkedIn: https://www.linkedin.com/in/ariel-marom-1612a510/
 
-**Blueprint IM-BP-13** · Edition 1.0 · Corpus of Informational Monism — Blueprints  
+**Blueprint IM-BP-13** · Edition 1.1 · 11 December 2026 · Corpus of Informational Monism — Blueprints  
 **Foundational work of the Theory of Informational Monism**  
-**Supersedes:** IM-LIGHT-2026-LUM01, Version 2.0  
+**Supersedes:** IM-BP-13, Edition 1.0; continuing IM-LIGHT-2026-LUM01, Version 2.0  
 **Registry:** IM-BP-00
 
 <!-- DOI: pending -->
@@ -16,23 +19,26 @@ Academia: https://ariel.academia.edu/ArielMarom · LinkedIn: https://www.linkedi
 
 ## Abstract
 
-The criterion of Light is the most criticised element of Informational Monism and the least analysed. This study separates five offices that the single word carries in the corpus — Light as the stream pervading the layers, as the micro-image of that stream in the rendered tier, as the criterion of what is preserved, as the quantity that ascends, and as annulment working by exclusion — and shows that the difficulties usually attributed to the criterion are difficulties of the composite. Two of the five require no measure and are damaged by the demand for one; two require a threshold and a scale respectively, which the architecture does not supply and lists as an open question; the fifth adds no debt of its own.
+Light connects the conditions of manifestation with the question of what a participant acquires. This study separates five offices that the word carries in Informational Monism — the Higher Light pervading the layers, its physical micro-image, the criterion of preservation, what ascends, and annulment by exclusion. Separating them distinguishes ontological commitments from the unresolved tasks of specifying a selector and an ordering of qualitative acquisition. Neither task requires treating Light as electromagnetic radiation or imposing a universal score on persons.
 
-A chapter is then given to physical light in its own terms, which the corpus has nowhere set out. Within a tier whose character is resistance, light is the un-compacted limit, and in that capacity it does five kinds of work. Four of them make the rendered world an arena: light realises operationally the lightlike causal structure that belongs to the geometry, so that the world is one; radiation makes the world legible and, at recombination, legible to itself; a radiation gradient supplies the budget on which local order is drawn; and a finite signalling speed yields horizons and bounded capacity, without which no record would be selective. The fifth is a condition of hosts rather than of arenas, the electromagnetic order being what binds matter into chemistry. These establish that light enables such conditions, not that it exists in order to enable them.
+Physical light is examined in its own terms. It operationally realises lightlike accessibility, carries traces of remote processes and supplies radiative gradients sustaining much terrestrial organisation. The wider electromagnetic order supports chemical hosts. Finite signalling speed structures access; cosmological horizons and storage bounds require additional conditions and are not deduced from that speed alone. These related offices make separation compatible with possible encounter while preserving the difference between source and receiver. They establish enabling conditions, not the purpose of those conditions.
 
-The study's philosophical proposal is that the corpus's micro-image relation is a likeness of **office** and not of substance: physical light holds within the physical tier the office the Higher Light is said to hold across the layers, namely presence throughout, which makes a domain one, and limitation, which makes a domain writable. This is argued to be the only reading on which the corpus's prohibition against treating Light as a physical quantity and its comparison of physical light to the Higher Light both stand. Its costs are entered in full, including a sharpened form of the standing objection that a likeness specified by a pattern is nearly empty until something constrains which patterns count. The study supplies no measure of Light, states six conditions that any future measure would have to satisfy, and explains why supplying one here would be the most criticisable act available to the programme.
+The philosophical proposal interprets micro-image as a likeness of **office**, not a measurable portion of spiritual substance or a physical emission from Higher Light. This interpretation remains compatible with the architecture's ontological grounding relation. Its content is constrained by the difference between a common source of possibility and determinate manifestations; merely renaming every connection Light fails that constraint. The physical and ontological sides retain their own grounds of justification. Their correspondence does not independently establish Higher Light.
 
+The positive argument then connects access with participation. Within IM, the Soul mediates a lived course, the eternal Monad owns its acquisition, and the temporary physical Avatar is a non-subject interface. A mixed case distinguishes painful experience from wrongful action, unresolved consequences in Reros and understanding retained as Light. Plural embodiment is considered through integration of achievement without shared autobiography, rather than an exhaustive choice between summation, selection and separate archives. The conditions developed in the current corpus constrain that integration without supplying a numerical measure or completing its phenomenology.
+
+The mission attributed to Light is consequently stated within the adopted directive ontology: inherited possibility can become an owned achievement through consequential encounter. Return bears acquired Experience rather than retracing an unchanged descent. Owned Light and a common widening arena remain distinct registers, with the adopted physical referent and a source disagreement made explicit. Six conditions delimit future accounts of selection and ordering; no calibrated measure is supplied. The study develops a focused philosophy of Light within the wider corpus, not a replacement for its integral treatment of Light, Energy and Gravitation.
 ---
 
 ## Highlights
 
 - One word, five offices. Most objections to the criterion of Light are objections to a composite; separated, the five divide into two that need no measure, two that do, and one that inherits.
 - **No inference runs between the physics of light and the Light of the architecture, in either direction.** The rule is stated once here so that the corpus may cite it, and is enforced against the author's own temptation to borrow support from physics.
-- Light is the un-compacted limit of a tier whose character is resistance: massless, without a rest frame, and accumulating no proper time. Four offices make the rendered world one, legible, open and finite — exactly the conditions under which a standpoint can pose a question, receive an answer, act at a cost, and leave a selective record.
-- The offices are not an independent five: two follow from a single physical fact, and a fifth is a condition of hosts rather than of arenas. The tidier count is declined. Enabling is not purpose. Nothing in the five offices shows that light exists in order to do this work; the directive reading is imported from a declared postulate and labelled where it appears.
-- The micro-image is a likeness of **office, not of substance** — the only reading on which both of the corpus's statements about physical light stand together.
+- Light is the un-compacted limit of a tier whose character is resistance: massless, without a rest frame, and accumulating no proper time. Four offices make the rendered world one, legible, open and finite — related conditions under which an embodied standpoint can pose a question, receive an answer, act at a cost, and leave a selective record.
+- The offices are not an independent five: causal access and horizon-related restriction share null structure but require distinct premises, and a fifth is a condition of hosts rather than of arenas. The tidier count is declined. Enabling is not purpose. Nothing in the five offices shows that light exists in order to do this work; the directive reading is imported from a declared postulate and labelled where it appears.
+- The micro-image is a likeness of **office, not of substance** — the reading adopted here without excluding ontological dependence.
 - The asymmetry between positive and negative experience is an authorial postulate derived from nothing in thermodynamics or information theory, and the resemblance to an information-theoretic horizon is a parallel and not an argument.
-- The architecture's single open entry on Light is really two obligations — a threshold for the criterion and a scale for what ascends — with a third behind them: a rule for combining what is realised through many simultaneous interfaces. No measure of Light is offered. Six conditions are stated instead, so that a future proposal can be judged rather than admired.
+- The architecture's single open entry on Light is really two obligations — a threshold for the criterion and a scale for what ascends — with a related task: integrating what is realised through plural interfaces without summing biographies. No measure of Light is offered. Six conditions are stated instead, so that a future proposal can be judged rather than admired.
 
 ---
 
@@ -56,7 +62,7 @@ Three rules govern the study.
 
 **The rule of deferred scope.** The esoteric and Kabbalistic treatments of Light are outside this study and are reserved to the author's forthcoming work, so that the terms fixed here are available there rather than being settled twice.
 
-Earlier thinkers are reconstructed under **[C]**, as structures adequate to the question at hand rather than as exhaustive interpretations, and none is cited in support of the architecture. The method is that of BP-08, *The Genealogy of Informational Monism*, and no line of descent is claimed.
+Earlier thinkers are reconstructed under **[C]**, as structures adequate to the question at hand rather than as exhaustive interpretations, and none is cited in support of the architecture. The method is that of BP-10, *The Genealogy of Informational Monism*, and no line of descent is claimed.
 
 ---
 
@@ -72,7 +78,7 @@ Earlier thinkers are reconstructed under **[C]**, as structures adequate to the 
 3.1. The un-compacted limit · 3.2. First office: light makes the world one · 3.3. Second office: light makes the world legible · 3.4. Third office: light pays for order · 3.5. Fourth office: light sets the horizon, and so the finiteness · 3.6. Fifth office: light binds matter · 3.7. What the five offices show, and what they do not
 
 **4. The Micro-Image, Read as a Likeness of Office**
-4.1. Two passages that must both stand · 4.2. Three readings of "micro-image", and the only one that survives · 4.3. The office, stated on both sides · 4.4. What the reading costs · 4.5. Three inferences the chapter blocks · 4.6. What the old maxim is doing · 4.7. Two objections that remain
+4.1. Two passages that must both stand · 4.2. Three readings of "micro-image", and the adopted interpretation · 4.3. The office, stated on both sides · 4.4. What the reading costs · 4.5. Three inferences the chapter blocks · 4.6. What the old maxim is doing · 4.7. Two objections that remain
 
 **5. The Criterion, the Annulment, and the Asymmetry Nothing Derives**
 5.1. The criterion stated · 5.2. Why the selection is moral-qualitative and not structural · 5.3. Why no conservation theorem can perform the sorting · 5.4. Conservation at three strengths · 5.5. What annulment does not assert · 5.6. The asymmetry, and the parallel that is not an argument · 5.7. The tension with the value of every experience · 5.8. Where a critic should press
@@ -101,17 +107,17 @@ Earlier thinkers are reconstructed under **[C]**, as structures adequate to the 
 
 No other physical thing has lent philosophy so much of its vocabulary. We speak of clear ideas and obscure ones, of illuminating an argument, of enlightenment, of a brilliant mind and a dim one. The figure is so thoroughly naturalised that it is easy to treat it as decoration, and harder to notice what it implies: that for as long as there has been philosophy, light has been the standing model for intelligibility itself.
 
-A figure recurring for two and a half millennia across traditions with no contact between them is either a coincidence of idiom or a sign that something about light does resemble something about understanding. This chapter asks what, precisely, the resemblance was taken to consist in, and reports four answers, because they differ and the differences matter.
+The recurrence of light across these philosophical traditions invites a comparison of what each makes it explain, without assuming independent origins or one shared doctrine. This chapter asks what, precisely, the resemblance was taken to consist in, and reports four answers, because they differ and the differences matter.
 
-The method is that of BP-08, *The Genealogy of Informational Monism*, and the restriction it imposes is carried here. The positions below are structural reconstructions adequate to the question at hand, marked **[C]**, offered as neither exhaustive interpretations of their authors nor as a line of descent terminating in the present architecture. No thinker named here held anything like Informational Monism, and none is cited in support of it **[I]**.
+The method is that of BP-10, *The Genealogy of Informational Monism*, and the restriction it imposes is carried here. The positions below are structural reconstructions adequate to the question at hand, marked **[C]**, offered as neither exhaustive interpretations of their authors nor as a line of descent terminating in the present architecture. No thinker named here held anything like Informational Monism, and none is cited in support of it **[I]**.
 
 ### **1.2. Plato: light as the third thing**
 
 The analogy of the sun in the sixth book of the *Republic* is the founding statement, and its structure is more exact than its fame suggests.
 
-Plato observes that sight requires something beyond the eye and the thing seen. An eye in working order, turned towards a visible object in the dark, sees nothing. What is needed is a third item, neither the organ nor the object, which joins them — and he calls it a yoke **[C]**. The sun is the cause of this joining and so of visibility, while being itself neither the seeing nor the seen. The analogy then transposes: the Good stands to the intelligible as the sun stands to the visible, giving to known things their truth and to the knower the power of knowing **[C]**.
+Plato observes that sight requires something beyond the eye and the thing seen. An eye in working order, turned towards a visible object in the dark, sees nothing. What is needed is a third item, neither the organ nor the object, which joins them — and he calls it a yoke **[C]**. The sun is the cause of this joining and so of visibility, without being identical with the power of seeing. The analogy then transposes: the Good stands to the intelligible as the sun stands to the visible, giving to known things their truth and to the knower the power of knowing **[C]**.
 
-What Plato isolates is a condition of a quite particular kind. It is not a property of the subject, not a property of the object, and not a relation the two could enter unaided. The capacity of a domain to be known is supplied by something that belongs to neither party to the knowing, and that is the first appearance in philosophy of what this study will call **legibility** — a feature of a domain rather than of anyone in it **[I]**.
+What Plato isolates is a condition of a quite particular kind. It is not a property of the subject, not a property of the object, and not a relation the two could enter unaided. The capacity of a domain to be known is supplied by something that belongs to neither party to the knowing, and that gives this study one model of **legibility** — a feature of a domain rather than of anyone in it **[I]**.
 
 ### **1.3. Plotinus: giving without loss**
 
@@ -139,22 +145,20 @@ Two things in this are worth carrying forward. The first is the criterion of sel
 
 ### **1.6. What the tradition saw, and what it could not have**
 
-The four reconstructions agree on something and lack something, and both are precise.
+The four reconstructions identify different problems. Plato relates visibility to intelligibility; Plotinus examines derivation without diminution; Grosseteste makes extension generated rather than presupposed; Suhrawardi joins manifestation to an order of being. Light links these inquiries, but their conjunction is a comparison made here, not evidence that the traditions asserted one doctrine **[C/I]**.
 
-They agree that light is the condition under which a domain is open to being known — Plato's third thing, Plotinus's undiminished giving, Grosseteste's generative form, Suhrawardi's self-manifestation. On that much the tradition is unanimous, and this study holds it to have been right.
+Modern physics adds accounts unavailable to those reconstructions: lightlike causal structure, the conditions of cosmological accessibility, and radiative gradients sustaining local organisation. Bounds on storage add assumptions concerning energy and geometry; they are not consequences of finite signalling speed alone (§3.5) **[P]**. These accounts explain physical conditions of access and persistence. They do not answer Plato's question about the Good or replace Plotinus's account of ontological dependence. The historical and physical questions meet without becoming the same question **[I]**.
 
-What the tradition could not have is any account of **why**. It had no invariant speed, and so no notion of a lightlike boundary to causal relation at all. It had no horizons and no bound on the informational capacity of a region, and so no way to see that the finiteness of light's speed is what makes a record selective. It had no thermodynamics, and so no way to see that the gradient between an incoming and an outgoing radiation field is the actual budget on which local order is drawn. Every one of these is now available, and every one of them is a reason — a physical reason — for what the tradition could only assert **[P]**.
+The gain is a better specified comparison. The cone, the horizon, the bound and the gradient supply no moral valuation. Whether an office described physically can recur in the architecture's account of manifestation is therefore examined under independently stated commitments, not credited with the authority of the earlier thinkers. Chapter 2 separates the meanings of Light; Chapter 3 specifies physical offices; Chapter 4 asks what their comparison can explain **[I]**.
 
-The modern physics of light therefore supplies what the metaphor always lacked. It also strips the metaphor of what the tradition had attached to it, since none of these reasons is evaluative: the cone, the horizon, the bound and the gradient say nothing about goodness, truth or wisdom. The next chapter separates the senses in which the corpus uses the word, and the one after it sets out the physical offices in their own right. Whether anything of the tradition's evaluative reading survives that separation is the question of Chapter 4 **[I]**.
-
-**Scope.** The treatments of Light in Kabbalah and in the esoteric traditions — the *Ohr*, the contraction, the vessels and their breaking — are not discussed in this study. They belong to the author's forthcoming work on Kabbalah and quantum physics within this paradigm, and are deferred to it entire, so that the terms this study fixes are available there rather than being settled twice **[I]**.
+**Scope.** The treatments of Light in Kabbalah and in the esoteric traditions — the *Ohr*, the contraction, the vessels and their breaking — remain reserved to the author's forthcoming work on Kabbalah and quantum physics within this paradigm **[I]**.
 ---
 
 ## **2. One Word, Five Offices**
 
 ### **2.1. Where the difficulty actually lies**
 
-The criterion of Light is the most criticised element of this architecture, and most of what is said against it is said against a composite. The corpus uses the word in at least five distinct offices, and the objections that look devastating when aimed at the composite divide, once the offices are separated, into some that are answered, some that are declared costs, and one genuine open debt.
+The criterion of Light is difficult to assess while the word is read as a composite. The corpus uses the word in at least five distinct offices, and the objections that look devastating when aimed at the composite divide, once the offices are separated, into some that are answered, some that are declared costs, and one genuine open debt.
 
 Separating them is therefore not housekeeping. It is the difference between a reader who finds the account mystical and one who finds it underdetermined at a stated point.
 
@@ -176,11 +180,11 @@ The corpus states the rule in one place and this study states it once, authorita
 
 > **No inference runs between the physics of light and the Light of the architecture, in either direction.**
 
-Nothing about photons, their speed, their masslessness or their quantum of action is evidence for or against any claim about the stream, the criterion, or what ascends. And nothing about the stream, the criterion or what ascends licenses any expectation about photons, any modification of electrodynamics, or any prediction whatever. The capital letter in the corpus marks the qualitative term and is not decoration; where the corpus means radiation it says photons **[Ax]**.
+No fact about photons, their speed, their masslessness or their quantum of action by itself establishes or refutes the stream, the qualitative criterion, or what ascends. And nothing about the stream, the criterion or what ascends licenses any expectation about photons, any modification of electrodynamics, or any prediction whatever. The capital letter in the corpus marks the qualitative term and is not decoration; where the corpus means radiation it says photons **[Ax]**.
 
 The rule cuts both ways, and the second direction is the one more often forgotten. A reader who takes the architecture to predict something about light has misread it; but an author who takes a fact about light to support the architecture has made the same mistake with the arrow reversed, and this study is written to make both errors visible **[I]**.
 
-Chapter 3 is nonetheless a chapter about the physics of light, and Chapter 4 is a chapter about a likeness between the two. Neither breaches the rule, because what is compared there is **what each does within its own domain**, and a comparison of offices is not an inference from one to the other. The distinction carries the whole weight of this study, and if it fails the study fails with it.
+Chapter 3 is nonetheless a chapter about the physics of light, and Chapter 4 is a chapter about a likeness between the two. Neither breaches the rule, because what is compared there is **what each does within its own domain**, and a comparison of offices is not an inference from one to the other. The distinction carries the comparison. It forbids transferring evidential authority, not testing whether an interpretation misstates the physics it invokes. An asserted bridge remains answerable to constraints in each domain; the rule supplies no immunity from that assessment (BP-09, §9.3).
 
 ### **2.4. Only two offices require a measure**
 
@@ -190,7 +194,7 @@ The decisive consequence of the separation halves the problem the composite pres
 
 **The micro-image requires no measure, and is damaged by one.** A likeness of office is not a magnitude. Any attempt to quantify how much of the Higher Light a photon carries converts the likeness into the substance reading that Chapter 4 shows to be unavailable **[counter]**.
 
-**The criterion requires a threshold.** A selector that cannot say, even in principle, where selection falls is not yet a criterion but the announcement of one. This is a real debt **[counter]**.
+**The criterion requires a threshold.** A selector without an independently justified account of where selection falls is not yet an operationally specified criterion. This is a real debt **[counter]**.
 
 **What ascends requires a scale.** A term that admits of more and less, and that is said to accumulate over a life and across lives, needs some account of what makes one accumulation greater than another. This is a second real debt, and it is not the same as the first: a threshold divides, a scale orders, and a programme might have one without the other **[counter]**.
 
@@ -200,20 +204,20 @@ So the architecture's open obligation concerning Light is two obligations, not o
 
 ### **2.5. What this study is for**
 
-Three things, and not a fourth. It gives the physical offices of light their own chapter, in their own terms, because the architecture has never set them out (Chapter 3). It determines what kind of relation the micro-image can be, closing a misreading the corpus currently permits (Chapter 4). And it separates the criterion, the annulment and the ascent far enough apart that the debt attaching to each can be stated and the objections against each answered or conceded individually (Chapters 5 to 7).
+Three tasks define this focused study. It gives the physical offices of light a connected treatment in their own terms (Chapter 3). It determines what kind of relation the micro-image can be, closing a misreading the corpus currently permits (Chapter 4). And it separates the criterion, the annulment and the ascent far enough apart that the debt attaching to each can be stated and the objections against each answered or conceded individually (Chapters 5 to 7).
 
-What it does not do is supply a measure of Light. That omission is deliberate, is the subject of Chapter 7, and is the single most important thing this study declines to do **[counter]**.
+Its focus differs from the wider synthesis of *Light, Energy, and Gravitation* (LE, §§17.1–20.4): the present question is how Light connects manifestation with owned acquisition. Chapter 7 states the remaining selector and ordering tasks without supplying a measure **[I/counter]**.
 ---
 
 ## **3. The Work of Physical Light in the Physical Universe**
 
 ### **3.1. The un-compacted limit**
 
-Within the manifest tier, physical light is the exception to everything the tier is made of.
+Within the manifest tier, physical light contrasts with the compacted forms through which the architecture describes resistance.
 
 The architecture describes that tier as compacted organisation: matter is stabilised form, and what distinguishes the density and inertia of a body from the fluidity of empty space is a postulated local latency, the retardation a knotted configuration incurs in sustaining its own coherence (Ax-06) **[Ax]**. Persistence, on this reading, is resistance. A world of bodies is a world of things that take time to be themselves.
 
-Light is not such a configuration. The photon has no rest mass and no electric charge; there is no inertial frame in which it is at rest, the Lorentz transformation being singular at the invariant speed; and along a null worldline no proper time accumulates **[P]**. It is not a compacted configuration, and the parameter of computational resistance therefore does not apply to it — not as a small value but as a quantity with nothing to measure **[I]**. Two further features sharpen the contrast. Light does not obstruct light: two beams cross without interacting at the level that matters for ordinary optics, whereas matter is very nearly defined by mutual exclusion **[P]**. And nothing overtakes it, so that it is not a fast thing within the manifest world but the boundary between what can be causally connected and what cannot **[P]**.
+Light is not such a configuration. The photon has no rest mass and no electric charge; there is no inertial frame in which it is at rest, the Lorentz transformation being singular at the invariant speed; and along a null worldline no proper time accumulates **[P]**. It is not a compacted configuration. Triptych I §8.3 permits an unencumbered, zero-resistance regime as an ontological contrast; it does not supply a measured photon resistance or derive light speed. The un-compacted reading adopted here retains that distinction between a qualitative limit and a calibrated parameter **[Ax/I]**. Two further features sharpen the contrast. Light does not obstruct light: two beams cross without interacting at the level that matters for ordinary optics, whereas matter is very nearly defined by mutual exclusion **[P]**. And nothing overtakes it, so that it is not a fast thing within the manifest world but the boundary between what can be causally connected and what cannot **[P]**.
 
 So within a tier whose whole character is resistance, light marks the limit at which resistance has nothing to act upon. That observation is structural rather than evaluative, and grounds everything that follows. The remainder sets out five kinds of work that this un-compacted limit does, each stated first as physics and then as what it contributes to the architecture.
 
@@ -227,31 +231,33 @@ A distinction must be kept here that is easily lost, and keeping it costs the of
 
 Light is therefore neither the author of causal order nor a dispensable decoration within it. It is the limiting mode along which that order is traversed, and the principal way in which remote processes enter relations of physical consequence: a star need not arrive at a receiver for its activity to leave a trace there **[I]**.
 
-For the architecture this is the physical realisation of something the order of fundamentality asserts but does not picture: that the manifest tier is one domain. A rendered world whose regions stood in no determinate causal relation would not be a world but a heap of unrelated patches, and the account of records — which requires that an earlier distinction remain available to a later interaction — would have nothing to run on **[I]**. Connectedness is not an ornament of the arena. It is a precondition of there being a history in it.
+For the architecture this is the physical realisation of something the order of fundamentality asserts but does not picture: that the manifest tier is one domain. A rendered world whose regions stood in no determinate causal relation would not be a world but a heap of unrelated patches, and the account of records — which requires that an earlier distinction remain available to a later interaction — would have nothing to run on **[I]**. A common causal order permits related histories without requiring every region to communicate with every other. Geometric accessibility and actual contact remain distinct.
 
 ### **3.3. Second office: light makes the world legible**
 
-Nearly everything any standpoint has ever known of the universe beyond its immediate surroundings has arrived as light. The qualification matters and is made here rather than left to a critic: neutrinos and gravitational waves are now also messengers, and the statement is one of overwhelming predominance rather than of exclusivity **[P]**.
+Most of our observational access to the universe beyond our immediate surroundings has come through electromagnetic radiation. The qualification matters and is made here rather than left to a critic: neutrinos and gravitational waves are now also messengers, and the statement is one of overwhelming predominance rather than of exclusivity **[P]**.
 
-The deepest case is cosmological. For its first several hundred thousand years the universe was opaque, its free electrons scattering radiation so efficiently that no photon travelled far. At recombination the electrons were bound into atoms, the scattering ceased, and the universe became transparent. The radiation released at that surface is still arriving, and it is the oldest readable record there is **[P]**.
+The deepest case is cosmological. For its first several hundred thousand years the universe was opaque, its free electrons scattering radiation so efficiently that no photon travelled far. At recombination most free electrons became bound in atoms, and the universe became largely transparent. Radiation from the last-scattering epoch is still arriving, providing the oldest electromagnetic snapshot available to observation **[P]**.
 
 That event deserves its philosophical weight, and it must be given at the right strength. The surface of last scattering is not the first record of any kind and not the beginning of cosmic history; its importance here requires neither claim. It marks a transition in **electromagnetic accessibility**, after which photons travelled largely freely and could carry information about a distant epoch to receivers arising much later within it **[P]**.
 
 In that restricted sense the arena became transparent to itself. The phrase attributes no common mind to the cosmos. It describes a relation between its differently situated organisations: one region can acquire traces of another, and a later system can reconstruct conditions that preceded its own existence, so that physical history is not confined to what some present organisation directly witnessed **[I]**.
 
-For the architecture, legibility is not a convenience. The account of participation turns on a question being posed under an arrangement and an answer being registered, and the account of retention turns on a difference remaining available to later processes. Both require that the tier be readable from inside it. A world that could not be read would be no one's world, and the standpoints the architecture places at its interfaces would have interfaces onto nothing **[I]**.
+For the architecture, legibility is not a convenience. The account of participation turns on a question being posed under an arrangement and an answer being registered, and the account of retention turns on a difference remaining available to later processes. Both require that the tier be readable from inside it. An interface without access to any physical distinction could support no reading of this arena **[I]**.
+
+The route has distinct requirements. An interaction must leave a difference available to a receiver; registration must preserve the relevant distinction under its operative conditions; understanding requires that distinction to enter a participant's lived course. Within IM the physical Avatar is a non-subject interface, the finite Soul mediates that course, and the Monad grounds whose encounter it is (IV, §§9.1, 15.1; BP-26, §§2–4) **[Ax/I]**. A maintained trace can therefore make an encounter possible without being its understanding. Nor does understanding guarantee a positive acquisition: a receiver may appropriate a correction or use its new capacity to deceive. Light's physical offices prepare access; the qualitative criterion concerns what the participant makes of it. This is the embodied route, not a claim that all Monadic experience requires photons. Chapter 5 follows the difference from available record to owned result.
 
 ### **3.4. Third office: light pays for order**
 
 Local order is not free, and in the one case we can examine closely it is light that pays.
 
-The Earth receives radiation from a source at roughly 5,800 kelvin and returns very nearly the same energy to space at roughly 255 kelvin. Energy balances; entropy does not. Because the outgoing radiation is far colder, it carries away many more quanta and far more entropy than arrives, and that difference is what permits the biosphere to maintain and increase its internal order without violating the second law **[P]**. Photosynthesis is the principal gate through which the gradient is drawn, and the entire structure of organised life on this planet is built on the free energy it supplies **[P]**.
+The Earth receives radiation from a source at roughly 5,800 kelvin and returns very nearly the same energy to space at roughly 255 kelvin. Energy balances; entropy does not. Because the outgoing radiation is far colder, it carries away many more quanta and far more entropy than arrives, and that difference is what permits the biosphere to maintain and increase its internal order without violating the second law **[P]**. Photosynthesis is a principal gate through which the biosphere draws on this gradient; it is not the source of every terrestrial regime of life **[P]**.
 
 This is the plainest refutation available of the idea that an informational architecture must find its own currency for the maintenance of order. It does not need one. The cost of local organisation is paid in the ordinary way of open systems far from equilibrium, and the corpus is explicit on the point, having withdrawn an earlier formulation in which intention contributed a free negentropic term to a local entropy balance **[P]**.
 
 The office is not a monopoly, and the qualification matters because the architecture must not be made to rest on a single route. Deep-subsurface microbial communities draw on geochemical sources, among them hydrogen generated radiolytically, independently of surface photosynthesis **[P]**. What sustained dissipative organisation requires is access to usable gradients, not a star shining upon every organism, and the dependence of a given regime on its sustaining source has to be established at the scale of that regime **[I]**.
 
-What the architecture gains is the answer to a question its own account of agency raises. Consequential action requires that something be expended: an arena in which choices cost nothing would record nothing. Radiation is the principal, and for the biosphere the dominant, way in which the manifest tier is energetically open rather than closed and running down in isolation, and it therefore supplies the budget on which the account of embodied agency is in fact drawn **[I]**.
+What the architecture gains is the answer to a question its own account of agency raises. Maintained embodied capacities require physical resources; their thermodynamic account cannot be replaced by a qualitative purpose. Radiation is the principal, and for the biosphere the dominant, way in which the manifest tier is energetically open rather than closed and running down in isolation, and it therefore supplies the budget on which the account of embodied agency is in fact drawn **[I]**.
 
 ### **3.5. Fourth office: light sets the horizon, and so the finiteness**
 
@@ -259,9 +265,9 @@ That the invariant speed is finite has a consequence which is usually taken as a
 
 Three limitations stand here which are related and are not interchangeable. The local cone structure establishes relations of causal accessibility at every point. The particular cosmological horizons — a largest region from which anything can have reached a given standpoint, and, in an accelerating expansion, regions from which nothing ever will — require further conditions concerning the spacetime and its history, and do not follow from the numerical finiteness of the signal speed alone **[P]**. And bounds on informational capacity are a third thing again, resting on additional assumptions about energy and geometry, with domains and degrees of generality that differ between formulations **[P]**. Light-cone limitation and bounds on storage are parts of one physical account, not one theorem under two names.
 
-Finiteness of capacity is what makes a record a record. If a region could retain everything, nothing in it would be selected; the distinction between what is kept and what is not — on which the architecture's criterion of preservation entirely depends — would have no purchase. The same point reaches the account of fixity: a record is historically fixed relative to a class of operations under which the correlations that would reverse it are inaccessible, and inaccessibility is a notion with content only where access is bounded **[I]**.
+Finite capacity makes selective retention consequential: a maintained organisation cannot indefinitely keep every physically available distinction. A record is nevertheless a specified retained relation, not a proof that the entire storage capacity is exhausted. Selection can concern the task and access arrangement even where storage remains available. Physical selectivity does not supply the qualitative criterion of Chapter 5. The same point reaches the account of fixity: a record is historically fixed relative to a class of operations under which the correlations that would reverse it are inaccessible, and inaccessibility is a notion with content only where access is bounded **[I]**.
 
-So the horizon is not a wall around a standpoint's world. It is the condition under which that world has a history that can be written at all **[I]**.
+A physical access boundary helps specify which history a situated receiver can read. It does not create historical occurrence or make the inaccessible unreal **[I]**.
 
 One further distinction belongs here and is made now rather than later. The horizon of this section is a specified limit of physical access. It is not the Horizon of the architecture's account of the Dynamic Absolute, which names a postulated and constitutively unattainable orientation of qualitative development; nothing about the first establishes anything whatever about the second. The contrast between them matters at least as much as any analogy: one concerns access within a geometry, the other a direction of development **[counter]**.
 
@@ -273,7 +279,7 @@ Because the photon is massless, the interaction it mediates has unlimited range 
 
 The scope of the word *light* must here be made explicit, because the office is easily overstated into nonsense. A chemical bond is not an assembly of rays acting as miniature strings, and the electromagnetic interaction of bound systems is not to be identified with a stream of freely propagating real photons. This office concerns the wider electromagnetic order, of which radiation is one manifestation, and what licenses including it is the physical relation between radiation and interaction — not a resemblance of names **[I]**.
 
-For the architecture this is a condition not of arenas but of **hosts**. Its account of embodiment requires organisations capable of maintaining the relevant capacities, and such organisations are chemical. The office is therefore real and belongs in the chapter, but it answers a different question from the first four, and the next section says why that matters **[I]**.
+For the architecture this is a condition not of arenas but of **hosts**. Its account of biological embodiment requires maintained chemical organisations. This does not make chemistry a universal condition of every possible Avatar (BP-26, §9.1). The office is therefore real and belongs in the chapter, but it answers a different question from the first four, and the next section says why that matters **[I]**.
 
 ### **3.7. What the five offices show, and what they do not**
 
@@ -281,15 +287,15 @@ The five offices are not five properties deduced from the photon's lack of rest 
 
 Two statements of limitation belong here, and they are made at the same volume as the thesis they qualify.
 
-**The offices are not an independent five.** The first and the fourth grow from a single physical fact — that there is a finite invariant speed of signalling. The first is the existence of the cone structure; the fourth is its finiteness. They are two consequences of one feature, not two features, and presenting them as independent supports would be double counting **[counter]**. The fifth office, as §3.6 says, is a condition of hosts rather than of arenas, and does not join the series the other four form. A tidier count could be had by suppressing one of these facts, and the tidiness would be purchased at the price the corpus refuses to pay elsewhere.
+**The offices are not an independent five.** The first and the fourth overlap through null-cone structure. Global horizons add conditions on spacetime history; capacity bounds add assumptions on energy and geometry. Their common dependence does not make them one theorem, and counting them as independent evidence for the ontology would be double counting **[counter]**. The fifth office, as §3.6 says, is a condition of hosts rather than of arenas, and does not join the series the other four form. A tidier count could be had by suppressing one of these facts, and the tidiness would be purchased at the price the corpus refuses to pay elsewhere.
 
-What survives the accounting is a thesis about conditions. Light is what makes the rendered world **one**, **legible**, **open** and **finite**. And those four are precisely the conditions an arena must satisfy for a standpoint to do the four things the architecture says standpoints do: to pose a question of a determinate world, to receive a registered answer, to act at a cost, and to leave a record that is selective because capacity is bounded **[I]**. The correspondence is between conditions and capacities, and it is close enough to be worth stating and loose enough that it should not be called a derivation.
+What survives the accounting is a thesis about conditions. Light is what makes the rendered world **one**, **legible**, **open** and **finite**. And those four are precisely the conditions an arena must satisfy for a standpoint to do the four things the architecture says standpoints do: to pose a question of a determinate world, to receive a registered answer, to act at a cost, and to maintain records under bounded access and resources **[I]**. The correspondence is between conditions and capacities, and it is close enough to be worth stating and loose enough that it should not be called a derivation.
 
 The four can also be said more briefly, and the brief statement is the better one. What light contributes is the **conversion of separation into possible encounter, under conditions that preserve the difference between a source and a receiver** **[I]**. A relation can connect two organisations without making them one organisation; a trace can disclose an absent event without reproducing it; a sustaining flux can preserve capacities without prescribing their use; and a boundary can restrict access without reducing what lies beyond it to nothing. These are four instances of one accomplishment, and that accomplishment is what makes an arena rather than a heap.
 
 **And enabling is not purpose.** This chapter has shown what light does. It has not shown, and cannot show, that light exists in order to do it. The step from "the arena has these conditions because of light" to "light is in the arena for the sake of these conditions" is an additional commitment, and the corpus treats it as such: the directive orientation of manifestation is a declared postulate, stated as the constitutive formulation of Causal Rendering, and it does not follow from any enabling fact however striking **[Ax]**. A reader may grant every office in this chapter and decline the directive reading without inconsistency.
 
-The word *mission* in the title of this study is therefore to be read as this chapter has used it: the work light does in the design, and not evidence of a designer's intention that it do so. Where the fuller ontology reads that work as directed, the reading is imported from a postulate and is labelled wherever it appears **[counter]**.
+The word *mission* in the title of this study is therefore to be read as this chapter has used it: the work light does in the design, and not evidence of a designer's intention that it do so. Within the fuller ontology that work has a positive place. The Creator provides possibilities, while participants must exercise them in encounters whose result is not already their acquired understanding. Light connects separated organisations without erasing their differences, allowing another's resistance or response to matter. Under directive teleology, this is part of why the arena is constituted: inherited possibility can become someone's achievement rather than remain an unused capacity (IV, §§3.2, 5.3–5.4) **[Ax/I]**. The orientation does not script the response. A receiver can refuse what becomes available, and imposed suffering is not justified by an achievement later won through it. The mission concerns conditions for consequential freedom, not a guarantee that every event serves it well.
 ---
 
 ## **4. The Micro-Image, Read as a Likeness of Office**
@@ -304,17 +310,17 @@ The second is a comparison. Physical light, carried by photons, is a micro-image
 
 Both passages are declared, both are retained, and neither is a slip. But a reader who finds the second without the first will conclude that photons carry the wisdom and love of the Creator in some attenuated measure, and that conclusion is precisely what the first forbids. The corpus as it stands leaves that misreading available. Closing it is the work of this chapter.
 
-### **4.2. Three readings of "micro-image", and the only one that survives**
+### **4.2. Three readings of "micro-image", and the adopted interpretation**
 
-What relation does *micro-image* name? Three candidates exhaust the plausible field.
+What relation does *micro-image* name? Three candidates distinguish the alternatives relevant here without exhausting every account of metaphysical dependence.
 
 The first is **likeness of substance**: physical light is the Higher Light in a diluted or divided portion, the same stuff at a lower intensity. This reading cannot be held. It would make the Higher Light a physical quantity, since what has portions in the rendered tier is measurable there, or else make physical light a qualitative achievement, since what is a portion of wisdom is not a radiation field. Either way the prohibition of §4.1 is violated **[counter]**.
 
-The second is **likeness by causal derivation**: physical light is produced by the Higher Light, which stands upstream of it as a source stands upstream of its emission. This reading also fails, and for a reason internal to the architecture rather than imposed from outside. The descent of the Higher Light is explicitly not an energy, not a flux and not a rate; a stream that produced photons would be a physical cause with physical effects, and the architecture would then owe a conservation account it does not offer and a prediction it has never made **[counter]**.
+The second is **likeness by physical emission**: Higher Light produces photons as a physical emitter produces radiation. This reading also fails, and for a reason internal to the architecture rather than imposed from outside. The descent of the Higher Light is explicitly not an energy, not a flux and not a rate; a stream that produced photons would be a physical cause with physical effects, and the architecture would then owe a conservation account it does not offer and a prediction it has never made **[counter]**.
 
-The third is **likeness of office**. Two things hold the same office when each does, within its own domain, the same kind of work. On this reading physical light and the Higher Light are not the same substance and stand in no causal relation; what they share is a function, discharged at different levels of the architecture. This reading violates neither passage: it attributes no physical quantity to Light and no qualitative or moral content to photons, and the comparison it licenses is a comparison of roles rather than of natures **[I]**.
+The third is **likeness of office**. Two things hold the same office when each does, within its own domain, the same kind of work. On this reading physical light is neither a measurable portion of Higher Light nor its physical emission; the comparison concerns functions discharged at different levels. This reading violates neither passage: it attributes no physical quantity to Light and no qualitative or moral content to photons, and the comparison it licenses is a comparison of roles rather than of natures **[I]**.
 
-Office-likeness is therefore the only reading on which both of the corpus's statements stand together. The remainder of this chapter states what the shared office is, what the reading buys, and what it costs.
+Office-likeness is the interpretation adopted here. Grounding answers why manifestation depends on its source; physical interaction specifies changes within an arena; office-likeness compares relations across those descriptions. Rejecting photon emission does not reject the first relation. In IV §4.4, the ontological bit gives inherited possibility determinate articulation, rather than delivering spiritual energy to a detector. These different relations belong within one informational ontology, not separate substances. The office interpretation is this study's proposal **[I]**; the Higher Light commitment is inherited **[Ax]**. LE §17.1 preserves the same distinction. The comparison explains how the two passages can stand together without claiming to exclude every alternative grounding account.
 
 ### **4.3. The office, stated on both sides**
 
@@ -322,7 +328,7 @@ The claim has content only if the office can be described twice, once for each l
 
 **Across the layers**, the Higher Light is described as the stream of the Creator's wisdom, love and potentials, pervading every layer down to baryonic matter, the substrate of greatest resistance to it. Its office is therefore twofold. It is the one thing present at every level, so that the layers constitute a single architecture rather than a stack of unrelated domains. And it is of itself unlimited, so that manifestation does not begin with it: a stream unlimited yields no stable world, and what makes a world possible is measure — the bit, the limited and operative packet of that stream **[Ax]**.
 
-**Within the physical tier**, light has an office of the same two parts, and here the description is independent of the architecture. It is present at the boundary of every causal relation, so that the tier constitutes one world rather than a heap of unrelated patches. And its speed is finite, so that capacity is bounded and a record is selective rather than total **[P]**.
+**Within the physical tier**, null cones bound causal accessibility and radiation traverses available routes without relocating its source. Finite signalling speed restricts access. Global horizons and capacity bounds retain the additional conditions stated in §3.5 **[P]**. Together with maintained records, these conditions allow situated disclosure within a common order, not universal contact among every pair of events **[I]**.
 
 The parallel is thus more specific than a resemblance of brightness or of priority. On each side the same two-part work is done: **presence throughout, which makes a domain one; and limitation, which makes the domain writable.** Pervasion without measure would give a domain with no stable content; measure without pervasion would give contents with no common domain. Both levels are described as requiring both, and that is the office this chapter proposes they share **[I]**.
 
@@ -340,15 +346,19 @@ The proposal can be made more definite, and more vulnerable, by taking the four 
 
 These are proposed correspondences of relation and not a demonstrated isomorphism. Their purpose is to make the thesis definite enough to be criticised: the relation would become empty if coherence, availability and realisation could mean anything whatever at the higher level, and what restrains them is the architecture's prior commitments — differentiated layers, received subjects, and a declared direction of development **[I]**.
 
+A constraint can now do work rather than merely name a debt. The comparison must preserve the difference between a source of possibility and a determinate manifestation. A reading on which every manifestation exhausts its source would fail the higher-side commitment; a reading on which any connection counts as Light would fail to specify the delimited organisation through which disclosure occurs. Calling both sides luminous repairs neither failure. Conversely, a common order permitting differentiated, bounded manifestations preserves the stated contrast without importing a detector above the Aether. This follows the typed-transfer test of RR §§6.1–6.3: state the preserved relation, then require its warrant in the receiving domain. Here that warrant remains ontological argument within IM, not confirmation borrowed from photons **[I]**.
+
+The two parts of the office also constrain one another. Common provenance alone would not explain why a manifestation has this determinate form; delimitation without a common order would leave no account of why its differences belong together. Within IM, the ontological bit addresses the first demand by articulating a limited possibility, while Higher Light places that articulation within inherited creative potential (IV, §4.4). This is the higher-side argument the physical comparison presupposes. Its force concerns the joint explanatory task of unity and determination. One may dispute whether the postulated relation performs that task, but the dispute now concerns an identified dependence rather than the suggestiveness of the word Light.
+
 ### **4.4. What the reading costs**
 
 Three costs are entered here rather than left for a critic, and the second is serious.
 
-The reading is **a postulate and not a finding**. Nothing in the five offices of Chapter 3 is evidence that there is a Higher Light. The physics establishes what light does in the physical tier; the claim that some further thing does analogous work across the layers is supplied by the architecture, and the likeness between them is declared **[Ax]**.
+The reading **inherits a postulate rather than discovering its bearer**. Nothing in the five offices of Chapter 3 establishes Higher Light. Ax-03a supplies that commitment; interpreting its micro-image through office-likeness is the present argument, not a new postulate or extension slot **[Ax/I]**.
 
-The reading inherits **Newman's objection**, and inherits it in a sharpened form. A likeness specified by a pattern — here, pervasion plus limitation yielding writability — is nearly empty unless something constrains which patterns count, since a sufficiently abstract pattern can be satisfied by almost any pair of domains. The corpus already carries that objection against its structural thesis generally, and against the independent specification of a non-spatial informational ground in particular; here it recurs at a new place, and the architecture does not supply the constraint that would answer it **[counter]**.
+The reading inherits **Newman's objection**, and inherits it in a sharpened form. A likeness specified by a pattern — here, pervasion plus limitation yielding writability — is nearly empty unless something constrains which patterns count, since a sufficiently abstract pattern can be satisfied by almost any pair of domains. The corpus already carries that objection against its structural thesis generally, and against the independent specification of a non-spatial informational ground in particular; here it recurs at a new place. Section 4.3 constrains the comparison internally, but does not independently establish the higher domain and its constitutive relations (BP-10, §2.4) **[counter]**.
 
-And the likeness is **asymmetrically checkable**. The physical side of the office is described by relativity, thermodynamics and cosmology, and can be examined by anyone. The other side is described only by the architecture's own statement of it. A parallel one half of which is independently specified and the other half of which is not cannot be confirmed from the specified half, however exact the fit appears; what the fit shows is that the architecture's description of the upper office was composed by someone who understood the lower one **[counter]**.
+And the likeness is **asymmetrically checkable**. The physical side of the office is described by relativity, thermodynamics and cosmology, and can be examined by anyone. The other side is described only by the architecture's own statement of it. A parallel one half of which is independently specified and the other half of which is not cannot be confirmed from the specified half, however exact the fit appears; fit can show compatibility with the declared commitments, but not independent corroboration of their bearer **[counter]**.
 
 What the reading buys is nonetheless real. It removes a misreading that the corpus currently permits; it gives the maxim *as above, so below* a content that can be stated and therefore disputed; and it locates the whole comparison in the register of structure, where the corpus's other claims live, rather than in a register of substance where it would owe a physics it does not have **[I]**.
 
@@ -391,7 +401,7 @@ What makes an invariant worth preserving, on this account, is not that it is com
 
 Each structural candidate fails as a criterion. **Complexity** does not select: an elaborate deception is more complex than a simple act of courage. **Stability** does not select: a durable resentment outlasts a transient generosity. **Correlation** does not select: a precisely organised system of exploitation is more tightly correlated than a loose habit of kindness. **Rarity** does not select, and the corpus refuses the identification of rarity, computational depth and dissipation with Light, since a configuration may be astronomically rare and thermodynamically expensive without being an achievement of any kind **[counter]**.
 
-That every structural candidate fails is evidence for the architecture's claim about the category of the criterion, and evidence against the hope of ever reducing it to one of them. It is not evidence that the criterion has been specified.
+These candidates do not by themselves determine the qualitative distinction. Their failure supports rejecting those identifications, not a theorem excluding every possible account with structural components. What matters positively is how acquired capacity enters a participant's developing relation to what is real and to other owners. Causal qualitet articulates developed reason, freedom and responsibility (IV, §20.2); it does not exhaust Light. Positive experience need not take the form of reflective human judgment, and unembodied participation is not excluded by the physical examples **[Ax/I]**.
 
 ### **5.3. Why no conservation theorem can perform the sorting**
 
@@ -419,6 +429,10 @@ Annulment asserts nothing whatever about fine-grained physical records or about 
 
 What is annulled is annulled in the qualitative register in which Light is conserved, and — decisively — it is annulled **for the Monad**. It is not carried upward with its Light. The claim is about what a standpoint takes from a life, not about what the universe retains **[Ax]**.
 
+Annulment must also be distinguished from unfinished responsibility. IV §10.1 interprets the existing doctrine through different objects: the negative affective burden is not an eternal component of Monadic achievement; an untransformed consequence remains in **Reros**, within the Soul's course, as work awaiting transformation. Pain undergone, a wrongful act and its unresolved consequence are not interchangeable. Losing recall cannot make an act never have occurred, and the end of a body does not clear what remains to be answered **[I]**.
+
+The positive relation is equally important. **Eneris** concerns what has been assimilated in the Soul's development; the Monad's enduring acquisition is not another complete archive. The eternal Monad owns what is won through the finite Soul's mediation, while the physical Avatar is temporary (IV, §§9.1, 10.1–10.2, 20.1). Thus a vehicle can end without making its owner's achievement anonymous. Nor must a painful scene remain accessible for its understanding to endure. This interpretation preserves the difference between what the Monad retains and what the Soul must still transform. The detailed articulation of those functions remains a task of Eliosophy, not a mechanism supplied by the boundary vocabulary **[Ax/I]**.
+
 ### **5.6. The asymmetry, and the parallel that is not an argument**
 
 The asymmetry between positive and negative experience is the architecture's most exposed single commitment, and this study puts it where the corpus puts it rather than softening it: **it is an authorial postulate, derived from nothing in thermodynamics and nothing in information theory** **[Ax]**.
@@ -435,28 +449,38 @@ The reconciliation available is one of addressee rather than of degree. To be ca
 
 Two things should be said about this reconciliation. It is consistent, and it is not free. The architecture now owes an account of a double bookkeeping in which the same episode falls under two evaluations with different addressees, and of what the second evaluation does — what it is for the Creator to value an experience that nothing carries upward. The corpus does not supply that account, and this study does not supply it either; it records the obligation **[counter]**.
 
+Follow the hypothetical investigator of IV §§10.1 and 20.2. An error harms a collaborator; the investigator recognises it, repairs only part of its consequences, and dies before completing the repair. The error remains an actual occurrence. The collaborator's pain is something undergone, not evidence of the collaborator's moral failure. The investigator's genuine understanding can be positive acquisition, while the unfinished consequence remains a task rather than becoming Light merely because it accompanied insight **[I]**.
+
+Memorising a corrected sentence would not itself establish that understanding. Becoming better at concealing the mistake would enlarge a capability without improving the relation to evidence or the collaborator. A responsible repair differs because its grounds address the error and acknowledge the other's claim. These distinctions apply the adopted qualitative commitments to one mixed case; they assign no score to its participants. They also show why valuing an entire history for the Creator need not mean carrying each of its burdens as the Monad's acquisition. Neither the subsequent learning nor that wider significance makes the original harm rightful.
+
+Partial repair also tests the distinction between achievement and completion. An investigator can genuinely understand an error while lacking the means to restore everything lost. What makes the understanding positive is its answerability to the actual failure and to the collaborator, not a declaration that the whole episode ended well. Acknowledging the outstanding consequence can itself change later participation without counting the consequence as already repaired. Conversely, feeling relieved after an apology does not establish that any understanding was acquired. The case therefore permits discrimination within an unfinished history. It requires neither an optimal final outcome nor a verdict about the participant's total spiritual worth.
+
 ### **5.8. Where a critic should press**
 
 Two objections are stronger than the rest, and both are conceded here as costs rather than answered.
 
-**An unmeasured moral criterion is not falsifiable by any case.** Because the criterion supplies no threshold, no procedure and no ranking, there is no particular history about which it can be shown to give the wrong answer. It can state what a dispute about a case would be about without being able to adjudicate one. Its standing therefore rests entirely on the coherence of the architecture that holds it, which is a weaker kind of standing than the architecture claims for its Core, and the corpus says as much **[counter]**.
+**Qualitative assessment is not an empirical test of enduring retention.** The mixed case distinguishes proposed achievements by their grounds; an application that equated concealment with responsible correction could be challenged against those grounds. This does not test whether Light survives a physical life. No independent procedure currently identifies that retained result. The doctrine therefore owes both justification of its qualitative commitments and an account of their retention; local moral discrimination alone discharges neither obligation **[counter]**.
 
-**And the placement invites the conflation it forbids.** Putting a moral selection at a physical boundary, and calling the physical boundary the place where the selection is effected, makes the prohibition of §5.3 harder to keep than it would be if the two had been sited apart. That is a cost of the architecture's own design, not of its exposition, and the most this study can do is to state the prohibition often enough that the placement does not do the arguing **[counter]**.
+**And the placement invites the conflation it forbids.** Putting a moral selection at a physical boundary, and calling the physical boundary the place where the selection is effected, makes the prohibition of §5.3 harder to keep than it would be if the two had been sited apart. That is a cost of the architecture's own design, not of its exposition, and its treatment requires keeping physical transfer, historical occurrence and qualitative selection distinct. Repeating a prohibition cannot substitute for the missing bridge **[counter]**.
 ---
 
 ## **6. The Return, and the Problem of Aggregation**
 
 ### **6.1. The small light**
 
-What ascends is described in the corpus with unusual concreteness. It is that portion of the Creator's potential — wisdom, love, self-sacrifice — which a Monad has realised **within the hard limits of physical matter**, and the limits are essential to the description rather than incidental to it. To realise such a potential there is to overcome the laws and constraints of matter, and the corpus names the mode of that overcoming self-sacrifice, undertaken for the sake of spiritual evolution **[Ax]**.
+What ascends is described in the corpus with unusual concreteness. It is that portion of the Creator's potential — wisdom, love, self-sacrifice — which a Monad has realised **within the hard limits of physical matter**, and the limits are essential to the description rather than incidental to it. To realise such a potential there is to overcome the laws and constraints of matter, and the corpus names the mode of that overcoming self-sacrifice, undertaken for the sake of spiritual evolution **[Ax]**. Overcoming concerns freedom exercised within those conditions, not suspension of physical law.
 
-The architecture thus makes the resistance of the arena a condition of the value of what is won in it: a potential realised where nothing resisted would not be the same achievement, which is why the tier of greatest resistance to the descending stream is also the tier in which something can be gained. The claim is ontological and not quantitative, and §6.4 says why the obvious measure is unavailable.
+The architecture thus makes the resistance of the arena a condition of the value of what is won in it: a potential realised where nothing resisted would not be the same achievement, which is why the tier of greatest resistance is an arena of acquisition rather than merely an obstacle to it. The claim is ontological and not quantitative, and §6.4 says why the obvious measure is unavailable.
+
+This describes the embodied route, not a condition that excludes the unembodied majority from Light. IV §§4.4 and 20.2 explicitly widen the scope to positive acquisition through other modes of participation, whose articulation remains Eliosophy's reserve **[Ax/I]**. Within the resistant arena, the mission is definite: a received capacity must be exercised, and its exercise can make a difference that was not already its owner's achievement. A correction offered by another remains an occasion until understood and answered. The inherited possibility is not defective because the participant has not yet won it; its actual exercise is the participant's contribution. Light names what this passage retains, not the quantity of resistance overcome. Neither suffering more nor commanding more interfaces establishes greater quality.
 
 ### **6.2. The ascent as the inverse of creation's order**
 
-The return runs by the inverse of the order of descent: from matter through energy and information to Light, and through the Creator **[Ax]**. The corpus states the governing relation compactly — reception from below is descent from above — so that the return is not a second mechanism added to the architecture but the same order traversed in the other direction **[Ax]**.
+The return runs by the inverse of the order of descent: from matter through energy and information to Light, and through the Creator **[Ax]**. The corpus also states that reception from below is descent from above (Ax-12b) **[Ax]**. That relation must not identify every passage with one reversible operation.
 
 Two cautions keep the inversion from being read as a physical process. The ascent is not a transport of anything through space: the Monad is not located where its Avatars are, and the registers through which the ascent is described are levels of dependence rather than places **[Ax]**. And the sequence matter → energy → information → Light is an ordering of registers and not a chain of conversions; no quantity is conserved along it, and the arrows are not reactions **[counter]**.
+
+IV §§4.4 and 6.4 distinguish the cargo and relation: descent articulates potential, reception relates a subject to an eligible whole, and ascent bears acquired Experience. Physical circulation through the Code Circuit has its own office and is not feedback enriching an invariant Source. Nor are bodily death, completion of the finite Soul and return to the Creator one transition. The last is not extinction; how individuation continues within the Creator's order remains Eliosophy's reserve (IV, §20.4) **[Ax/I]**. The inverse-order image therefore concerns related positions with a changed acquisition, not the undoing of a life.
 
 ### **6.3. Two registers of what is won**
 
@@ -464,11 +488,15 @@ The architecture carries what is won in two registers at once. Light ascends; an
 
 The two-way balance between these registers is stated qualitatively and owes no rate; whether any quantitative form of it can be given without betraying its constitutive reading is, the corpus is explicit, an open question, and this study adds nothing to it **[counter]**. A balance without a rate is weaker than a conservation law and stronger than a metaphor: it asserts that the two movements are related, and declines to say by how much.
 
+The physical-Universe referent of Ax-20b is adopted here from III §19.1, as in BP-09 §9.3. IV §5.4 instead denies that widening means physical volume or cosmological expansion; its §20.3 restates the two registers without removing that difference. The sources are not silently harmonised. Owned Light belongs to its Monad; common widening concerns conditions for further participation. Neither is an allocated share of the other. Enlarged trust illustrates shared fruitfulness but does not replace the physical claim, derive extent from counting relations, or provide a Light-to-energy conversion **[Ax/I/counter]**.
+
+Widening also differs from renewing exhausted forms. Renewal makes conditions available again; physical widening concerns the arena's extent. A fixed arena might permit indefinitely many reorganisations, so continuing development alone does not prove that extent must increase. The stronger commitment makes the constitution of the common arena itself responsive to what is acquired, without making that arena a common owner (RR, §9.5). That is the philosophical gain sought and the additional relation a realisation must explain. It cannot be replaced by the observation that a discovery benefits other investigators **[I]**.
+
 ### **6.4. Why self-sacrifice is not a thermodynamic cost**
 
 The temptation here is precise and worth naming, because the corpus has already fallen into it once and corrected itself.
 
-The thermodynamic cost of any realisation in matter is paid in the ordinary way: metabolically, by exporting entropy to the environment, on the budget that light supplies (§3.4) **[P]**. Self-sacrifice, in the corpus's sense, is a qualitative mode and not that cost. Identifying the two would reintroduce exactly the free negentropic term that both monographs, BP-05 and BP-01, withdrew — a contribution to a local entropy balance that nothing pays for — and would make a moral category into a physical quantity in a single step **[counter]**.
+The thermodynamic cost of any realisation in matter is paid through physical processes, including metabolic entropy export, on the available gradients (§3.4) **[P]**. Self-sacrifice, in the corpus's sense, is a qualitative mode and not that cost. Identifying the two would reintroduce exactly the free negentropic term that both monographs, BP-05 and BP-01, withdrew — a contribution to a local entropy balance that nothing pays for — and would make a moral category into a physical quantity in a single step **[counter]**.
 
 So an act of self-sacrifice costs what any act costs, thermodynamically, and the architecture's claim about it is not a claim about that cost. The expensive act and the valuable act are not the same notion, and nothing in the architecture suggests they vary together.
 
@@ -478,19 +506,25 @@ The fuller ontology makes two commitments about embodiment which, with the accum
 
 Re-embodiment is **unbounded**: because the Monad is not terminated by anything that happens in physical time, it may enter manifestation again without limit **[Ax]**. And embodiment may be **simultaneous and plural**: a Monad of high level and experience is held capable of embodying at once in tens, hundreds or thousands of Avatars, in different places of the Universe and in different chemistries and biologies, standing to each in a relation of access and consequence rather than of containment **[Ax]**.
 
-Now add the criterion. If what ascends is what a Monad has realised, and a Monad realises through many interfaces at once and through many lives in succession, then the architecture owes an account of how what is won through many is one. Three options are available, and the corpus chooses none.
+Now add the criterion. If what ascends is what a Monad has realised, and a Monad realises through many interfaces at once and through many lives in succession, then the architecture owes an account of how what is won through many is one. Three familiar options expose demands, but do not exhaust the current corpus's approaches.
 
 **The streams may sum.** What is realised through each Avatar is added to a single accumulation. This is the most natural reading of a ledger, and it requires precisely the scale that §2.4 identified as missing: addition presupposes commensurability, and nothing has established that what is realised in one chemistry is commensurable with what is realised in another **[counter]**.
 
-**The streams may be selected among.** The criterion applies not once per life but across the simultaneous set, so that what ascends is the best of what was realised rather than the total. This avoids the demand for addition and sharpens the demand for a threshold, since selection among incommensurables is harder than selection within one life **[counter]**.
+**The streams may be selected among.** The criterion applies not once per life but across the simultaneous set, so that what ascends is the best of what was realised rather than the total. This avoids addition but requires a comparative ordering, not merely an eligibility threshold; where achievements are incomparable, a unique best need not exist **[counter]**.
 
 **The streams may remain separate.** Each is carried without being combined, so that a Monad's accumulation is a plurality rather than a sum. This is the most parsimonious option and the least congenial to the architecture's own language of accumulation and ascent, which speaks throughout as though there were one thing growing **[counter]**.
 
-The corpus registers the mutual relation among the experiential streams of simultaneously embodied Avatars as an open question with a stated destination and an unstated relation. This study's contribution is to identify that slot as **a problem about Light** rather than about embodiment, and therefore as the third face of the debt that Chapter 7 states: a criterion needs a threshold, a quantity needs a scale, and a plurality of simultaneous realisations needs a rule of combination **[I]**.
+**Acquisitions may be integrated without being added.** IV §14.4 separates unity of ownership, integration of achievement and possible lived co-presence. BP-26 §§9.2–9.5, Definition 9.1, gives the second level four conditions: each acquisition retains its actual provenance; interfaces have partitioned autobiographical access; common ownership supplies no signal in accessible outcomes; and a kairological partial order relates development without introducing a global physical present **[I]**.
+
+Learning to share under scarcity and to exercise restraint amid abundance can develop one owner's judgment without forming a sum or selecting one lesson as the winner. The histories remain different; their result need not remain two inert archives. This illustrates the proposed integration, not an observed instance of plural embodiment. Its positive content is a developed relation to possibilities whose acquisition has identifiable provenance. No Avatar thereby retrieves the other's biography, and multiplying embodied lifetimes measures neither a Soul's duration nor its Light.
+
+E-28 remains open concerning the form of plural awareness, including lived co-presence; the integration conditions are not a finished dynamics. E-15 still concerns qualitative selection and ordering. This study connects those questions through Light without reducing embodiment to arithmetic or claiming that either entry is closed **[I/counter]**.
+
+The owner's unity matters because acquisitions can qualify one another. Restraint can change how a developed capacity is exercised; understanding another's dependence can change what sharing means. An inventory preserves the two descriptions but need not express that changed relation. Integration names the latter task while provenance prevents either history from being rewritten as the other. Any later expression through an Avatar still has local physical conditions: the owner's unity provides no independent decoding resource. This is a claim about the form of retained development, not a covert channel between simultaneous lives.
 
 ### **6.6. What the return claims, and at what strength**
 
-Gathered, the account of the return asserts four things of descending security. That the architecture has a direction of return at all is required by its structure, since an order that only descended would have no place for what is achieved in its lowest tier **[Ax]**. That what returns is selected rather than complete is the criterion of Chapter 5, with its stated debt **[Ax]**. That the arena widens with what is won is the two-way balance, qualitative and without a rate **[Ax]**. And that what is won through many interfaces is one accumulation is **not asserted** by the corpus and should not be read into it: the language of ascent invites the reading, and the register withholds it **[counter]**.
+Gathered, the account of the return asserts four things of descending security. That the architecture has a direction of return at all is required by its structure, since an order that only descended would have no place for what is achieved in its lowest tier **[Ax]**. That what returns is selected rather than complete is the criterion of Chapter 5, with its stated debt **[Ax]**. That the arena widens with what is won is the two-way balance, qualitative and without a rate **[Ax]**. A single arithmetic accumulation is not asserted. Integration of achievement now has stated conditions, while lived co-presence and a complete integration law remain open (BP-26, §9.5) **[I/counter]**.
 ---
 
 ## **7. The Debt, and Why It Is Not Paid Here**
@@ -505,13 +539,15 @@ That standing matters. A debt a programme has itself entered, with its closure c
 
 The slot as stated is a single entry, and §2.4 showed that it covers two obligations which can be met independently.
 
-**The threshold.** The criterion divides: some of what a life contained is carried and some is not. A division requires a boundary, and the architecture supplies none — not a sharp one, not a vague one, not a procedure for locating one in a particular case. This is what a selector owes.
+**The threshold.** The criterion divides: some of what a life contained is carried and some is not. A division requires justified grounds of inclusion. The architecture supplies qualitative commitments, but no independently specified procedure that settles the full selection in a particular life. This is what the selector task owes.
 
-**The scale.** What ascends is spoken of as accumulating, as being greater in one life than another, and as growing across lives. Accumulation requires an ordering, and the architecture supplies none. This is what a quantity owes.
+**The scale.** What ascends is spoken of as accumulating, as being greater in one life than another, and as growing across lives. Comparative growth requires an ordering, and no independently justified ordering of the full range of acquisitions is supplied. This is what that task owes.
 
 They are genuinely separable. A programme might possess a threshold without a scale — able to say what is carried without being able to rank two carryings — or a scale without a threshold, able to order achievements while leaving the cut-off undefined. Treating them as one obligation makes the debt look larger and less tractable than it is, and this study accordingly proposes that the register's single slot be read as two, **the threshold of the criterion** and **the scale of what ascends**, with the aggregation rule of §6.5 as the third face of the same cluster.
 
 The proposal is a division of an existing slot and not the opening of new ones. That is deliberate: adding entries to a shared register invites collisions with entries the architecture opens elsewhere, and a decomposition carries no number of its own **[I]**.
+
+Neither task requires a compulsory real-valued score. A threshold may be a reasoned eligibility procedure; an ordering may be partial, leaving some acquisitions incomparable. An account of development can distinguish transformation from repetition without adding every gain into one scalar (LE, §20.2). These are possible forms of an answer, not completed answers. Comparison within a declared question must also remain distinct from a ranking of persons by spiritual worth **[I]**.
 
 ### **7.3. What a measure would have to satisfy**
 
@@ -527,36 +563,38 @@ The useful thing a study at this distance can do is to state the conditions in a
 
 **It may not deliver interpersonal rankings the architecture declines.** The corpus holds that distinct histories need not be comparable in every respect, and a measure that ordered persons by quantity of Light would contradict a commitment the architecture has made rather than discharge one **[Ax]**.
 
-**And it may license no clinical, diagnostic or evaluative use of persons.** The corpus maintains an explicit quarantine on its interface quantities for this reason — uncalibrated, not a measure of consciousness, licensing no clinical claim — and a measure of qualitative achievement would be more dangerous in that respect and not less **[counter]**.
+**And it may license no clinical, diagnostic or quantitative spiritual grading of persons.** The corpus maintains an explicit quarantine on its interface quantities for this reason — uncalibrated, not a measure of consciousness, licensing no clinical claim — and a measure of qualitative achievement would be more dangerous in that respect and not less **[counter]**.
 
 ### **7.4. Why this study supplies none**
 
-Because the conditions of §7.3 are not a formality, and because the one thing worse than an unpaid debt here is a debt paid with a stipulation.
+The six conditions of §7.3 require a defended candidate, not a formula introduced to make the programme appear complete. The arguments here supply no independently justified selector or ordering that meets them. An uncalibrated quantity states an architectural requirement, not an empirical law, and the requirement does not become a law because assigning a number would complete a diagram **[I]**.
 
-A measure of moral-qualitative value, offered by the author of the architecture that needs one, would be the most criticisable act available to this programme. It would convert a declared gap — assessable, and respectable to a serious reader — into a construction that could be shown to misrank cases, and the misranking of cases in a theory of what survives a life is not a technical embarrassment. The architecture rests throughout on the principle that a quantity without an independent operational definition states an architectural requirement and not a law, and the principle does not suspend itself when the quantity would complete the structure **[I]**.
+The objection is not that a proposed account might fail on a case. A candidate with declared grounds and consequences would allow criticism that an unspecified promise cannot meet. Misclassifying concealment as responsible acquisition would be a reason to revise that candidate, not a reason to protect the programme from concrete assessment. Nor is the author's participation in proposing a criterion by itself a disqualification. The demand is that its evaluative premises and decisions be justified rather than borrowed from the desired conclusion.
 
-There is also a reason internal to this study. Chapters 3 and 4 have just argued that the physics of light supplies nothing evaluative, and that the likeness between physical light and the Higher Light is one of office and not of substance. A measure of Light proposed in the same document would be read — correctly — as an attempt to recover from the physics what the physics was just shown not to contain **[counter]**.
+The physical discussion supplies no such premises. A future qualitative formalism is not forbidden merely because it appears beside physics; what is refused is an unsupported conversion of physical magnitudes into value (LE, §20.4). Independent normative argument could motivate an ordering without extracting wisdom from a radiation field. Until a candidate can state what it distinguishes, why the distinction matters and how it handles a mixed case, no measure offered here would discharge E-15 **[counter]**.
 
 ### **7.5. What is gained by leaving it open**
 
 Something is gained, and it is not merely the avoidance of error. A programme that states what it owes can be worked on. The decomposition of §7.2 tells a future enquirer that two different constructions are needed and can be attempted separately; the conditions of §7.3 tell him what either would have to do; the aggregation problem of §6.5 tells him that a third waits behind both. That is a research programme, where the corpus had one entry marked open.
 
-The residue should be stated without consolation. As §5.8 said, an unmeasured moral criterion cannot be refuted by any particular case, and the architecture's account of what survives a life therefore rests on a weaker footing than its account of records, horizons or fixity — openly **[counter]**. A reader who declines the criterion for that reason has not misunderstood the architecture; he has weighed a declared cost and found it too high, which is what declared costs are for.
+The residue concerns justification and retention, not a ban on particular judgments. Section 5.8 distinguishes assessing an application from testing survival of its result. The latter has no independent operational test here, and philosophical coherence is not a substitute for such evidence **[counter]**. A reader who declines the criterion for that reason has not misunderstood the architecture; he has weighed a declared cost and found it too high, which is what declared costs are for.
 ---
 
 ## **8. Conclusion: The Office That Repeats**
 
-The word *Light* does five kinds of work in this architecture, and almost every difficulty attributed to it is a difficulty of the composite. Separated, the five divide cleanly. Two of them — the stream that pervades the layers and the micro-image within the rendered tier — require no measure and are damaged by the demand for one. Two of them — the criterion that divides and the quantity that accumulates — require a threshold and a scale respectively, and the architecture has neither. The fifth, annulment, is the criterion working by exclusion and adds no debt of its own. A single unpayable obligation turns out to be two statable ones, with a third, the rule for combining what is realised through many interfaces at once, waiting behind them.
+The word *Light* does five kinds of work in this architecture, and almost every difficulty attributed to it is a difficulty of the composite. Separated, the five divide cleanly. Two of them — the stream that pervades the layers and the micro-image within the rendered tier — require no measure and are damaged by the demand for one. Two of them — the criterion that divides and the quantity that accumulates — require a threshold and a scale respectively, and the architecture has neither. The fifth, annulment, is the criterion working by exclusion and adds no debt of its own. A single unpayable obligation turns out to be two statable ones, with a related integration task now constrained by provenance and partitioned access, though not completed.
 
 Between the physics of light and the Light of the architecture no inference runs, in either direction, and both forms of the error have been kept visible: the reader who expects the architecture to predict something about photons has misread it, and the author who takes a fact about photons to support the architecture has made the same mistake reversed.
 
-What can be said about physical light, said in its own terms, is nevertheless remarkable, and the architecture had never set it out. Light is the un-compacted limit of a tier whose whole character is resistance: massless, without a rest frame, accumulating no proper time, unobstructed by itself. In that capacity it does four things that make the rendered world an arena rather than a heap. It makes the world **one**, realising operationally the lightlike causal structure that belongs to the geometry itself. It makes the world **legible**, and at recombination legible to itself, leaving the oldest record open to electromagnetic astronomy. It makes the world **open**, supplying through a radiation gradient a budget on which local order can be drawn. And it makes the world **finite**, since a finite signalling speed gives every standpoint a horizon and every region a bounded capacity — which is what makes a record selective rather than total. A fifth office belongs to hosts rather than to arenas: the electromagnetic order binds matter into the chemistry on which any organisation capable of embodiment is built. The first four are the conditions an arena must satisfy for a standpoint to pose a question, receive an answer, act at a cost, and leave a mark that lasts because not everything can. Said once rather than four times: what light contributes is the conversion of separation into possible encounter, under conditions that preserve the difference between a source and a receiver.
+The physical account gives those philosophical questions a specified arena without settling them. Light is the un-compacted limit of a tier whose whole character is resistance: massless, without a rest frame, accumulating no proper time, unobstructed by itself. In that capacity it does four things that make the rendered world an arena rather than a heap. It makes the world **one**, realising operationally the lightlike causal structure that belongs to the geometry itself. It makes the world **legible**, and at recombination legible to itself, leaving the oldest record open to electromagnetic astronomy. It makes the world **open**, supplying through a radiation gradient a budget on which local order can be drawn. And it makes access **bounded** through lightlike structure; global horizons and capacity bounds retain their additional assumptions. Records are specified retained relations, not deductions from finite signalling speed alone. A fifth office belongs to hosts rather than to arenas: the electromagnetic order binds matter into the chemistry of known biological hosts, without prescribing every possible Avatar. The first four are the conditions an arena must satisfy for a standpoint to pose a question, receive an answer, act at a cost, and maintain a selective mark under its declared conditions. Said once rather than four times: what light contributes is the conversion of separation into possible encounter, under conditions that preserve the difference between a source and a receiver.
 
 None of this shows that light exists in order to do any of it. Enabling is not purpose, and the directive reading of manifestation is a postulate imported from the fuller ontology and labelled wherever it appears.
 
-The philosophical proposal of this study is narrower than the chapter that contains it and is the reason for the rest. The micro-image is a likeness of **office**, not of substance: physical light holds within the physical tier the office that the Higher Light is said to hold across the layers — presence throughout, which makes a domain one, and limitation, which makes the domain writable. That reading is the only one on which the corpus's two statements about physical light stand together. It costs a postulate; it inherits, in a sharpened form, the standing objection that a likeness specified by a pattern is nearly empty until something constrains which patterns count; and it is checkable on one side only, since the lower office is described by physics and the upper by the architecture alone. What it earns is that an old maxim becomes a thesis — the claim that an office may recur at different levels under its own local conditions — and a thesis, unlike a maxim, can be examined and can be wrong.
+The philosophical proposal of this study is narrower than the chapter that contains it and is the reason for the rest. The micro-image is a likeness of **office**, not of substance: physical light holds within the physical tier the office that the Higher Light is said to hold across the layers — presence throughout, which makes a domain one, and limitation, which makes the domain writable. That reading preserves the corpus's two statements while remaining compatible with grounding. It inherits Ax-03a rather than introducing a new postulate; it inherits, in a sharpened form, the standing objection that an internally constrained pattern still requires independent justification of its higher bearer; and it is checkable on one side only, since the lower office is described by physics and the upper by the architecture alone. What it earns is that an old maxim becomes a thesis — the claim that an office may recur at different levels under its own local conditions — and a thesis, unlike a maxim, can be examined and can be wrong.
 
-Twenty-five centuries ago the tradition saw that light is the condition under which a domain is open to being known, and had no account of why. The account now exists, and it is a physical one, and it contains nothing evaluative. Whether something answering to that office also holds across the layers of an architecture is not settled by it, and this study does not pretend otherwise. What it offers is the question asked precisely: not whether light is holy, but what work light does, and whether that work is the kind of work that can be done twice.
+The older inquiries distinguished intelligibility, undiminished giving, generated extension and self-manifestation. Physical explanation now specifies conditions of access without replacing those questions. Within IM their contemporary meeting is positive: manifestation offers determinate encounters, the Soul mediates their integration into a lived course, and the Monad retains its own acquired quality. What ascends is neither a photon nor an anonymous cosmic asset. Unresolved consequences remain work; a painful history need not become an eternal burden; return bears Experience and is not extinction.
+
+The mission of Light, within the directive ontology adopted here, is to connect a common source of possibility with differentiated participation in which something can genuinely be won. The physical side permits encounter without fusion; the qualitative side concerns what an owner makes of it. Shared fruitfulness does not appropriate the owner's acquisition, and enduring acquisition does not close it within a private archive. These connected offices state why Light matters to this architecture even while selection, ordering and the full form of plural integration remain unfinished.
 ---
 
 ## **Appendix A. The Five Offices and Their Grades**
@@ -564,22 +602,22 @@ Twenty-five centuries ago the tradition saw that light is the condition under wh
 | Office | What the word names | Anchor in the corpus | Grade | Measure required |
 |:--|:--|:--|:--|:--|
 | Stream | The Creator's wisdom, love and potentials pervading every layer | Ax-03a | **[Ax]** | None; the demand is a category error |
-| Micro-image | Physical light as the image of that office in the rendered tier; the bit as its limited packet | Ax-03a | **[Ax]** | None; a measure converts it into the substance reading |
+| Micro-image | Physical light as office-image; ontological bit distinguished from photons | Ax-03a | **[Ax/I]** | None; a measure converts it into the substance reading |
 | Criterion | That in virtue of which some of a life is carried and some is not | Ax-11a | **[Ax]** | **A threshold** — open |
-| What ascends | The portion of the Creator's potential realised within the limits of matter | Ax-12b; Ruling 17 | **[Ax]** | **A scale** — open |
+| What ascends | The Creator's potential acquired through participation; matter is the embodied route | Ax-12b; Ruling 17 | **[Ax]** | **A scale** — open |
 | Annulment | The criterion working by exclusion at the floor of the physical tier | Ax-11a | **[Ax]** | Inherits the criterion's debt |
 
 ## **Appendix B. Concordance of the Light Cluster**
 
-Entries cite the unified inventory and register of BP-01 and add nothing to either.
+Entries retain BP-01 identifiers and add none. Current applications are linked to the cited editions; this concordance is not a fresh audit of the entire registry.
 
 | Element | Where it bears on Light | Treated at |
 |:--|:--|:--|
 | **Ax-03a** | Higher Light, physical light as micro-image, the bit as limited packet | §§2.2, 4.1–4.3 |
-| **Ax-06** | Computational resistance; light is not a bearer of it | §3.1 |
+| **Ax-06** | Compacted resistance and the unencumbered regime; no measured photon parameter | §3.1 |
 | **Ax-11a** | Selective preservation: what is retained is Light; annulment | §§5.1–5.5 |
 | **Ax-11b** | Every experience retains value for the Creator | §5.7 |
-| **Ax-12b** | Reception from below is descent from above; the ascent | §§6.1–6.2 |
+| **Ax-12b** | Reception/descent distinguished from acquired ascent and physical circulation | §§6.1–6.2 |
 | **Ax-20a** | Dark energy as the radiance of the Aether | §2.2, as placement and not exchange |
 | **Ax-20b** | Two-way balance: Light ascends, the arena widens | §6.3 |
 | **Ax-09d**, **Ax-09e** | Unbounded re-embodiment; simultaneous plural embodiment | §6.5 |
@@ -587,15 +625,15 @@ Entries cite the unified inventory and register of BP-01 and add nothing to eith
 | **Ax-30**, **Ax-32** | Resource-relative fixity; boundary unitarity | §§3.5, 5.5 |
 | **Ax-17a** | The directive orientation of manifestation | §3.7 |
 | **E-15** | Calibration of the Light criterion | Ch. 7, read as two obligations |
-| **E-28** | Mutual relation among the streams of simultaneous Avatars | §6.5, identified as a Light problem |
+| **E-28** | Plural streams; achievement integration distinguished from lived co-presence | §6.5; IV §14.4; BP-26 §9.5 |
 
-**Register action.** No slot is opened. One existing entry, E-15, is read as the two obligations it already contained — the threshold of the criterion and the scale of what ascends — and §6.5 identifies E-28 as the third face of the same cluster. A decomposition carries no identifier of its own, which is why this form was chosen over new entries.
+**Register action.** No slot is opened. One existing entry, E-15, is read as the two obligations it already contained — the threshold of the criterion and the scale of what ascends — and §6.5 relates E-28 to that cluster without reducing its phenomenological question to Light aggregation. A decomposition carries no identifier of its own, which is why this form was chosen over new entries.
 
 ## **Appendix C. Attribution and Provenance**
 
 **The corpus's claims.** The five offices, the criterion and its moral-qualitative character, the annulment and its restrictions, the asymmetry as an authorial postulate, the two-way balance, the prohibition against reading Light as a physical quantity, and the citation of the old maxim as a formulation and not as evidence are all the corpus's own, and are cited to it.
 
-**This study's proposals.** Three, and they are the only ones. The reading of the micro-image as a likeness of office rather than of substance (§4.2–4.3), offered as a proposal with its costs entered at §4.4. The statement of the four conditions of an arena and their correspondence to what a standpoint does (§3.7), offered as a correspondence and expressly not as a derivation. And the decomposition of the open entry into a threshold and a scale, with the aggregation rule identified as a third face (§§2.4, 6.5, 7.2).
+**This study's proposals.** Three connected interpretations, not new canonical commitments. The reading of the micro-image as a likeness of office rather than of substance (§4.2–4.3), offered as a proposal with its costs entered at §4.4. The statement of the four conditions of an arena and their correspondence to what a standpoint does (§3.7), offered as a correspondence and expressly not as a derivation. And the decomposition of the open entry into a threshold and a scale, with integration related to E-28 without claiming its closure (§§2.4, 6.5, 7.2).
 
 **Earlier thinkers.** Plato, Plotinus, Grosseteste and Suhrawardī are reconstructed under **[C]** at a level of structure adequate to the question. No claim of descent is made, and none is cited in support of the architecture; Grosseteste's resemblance to a generated extension is named and then disarmed at §1.4.
 
@@ -603,19 +641,35 @@ Entries cite the unified inventory and register of BP-01 and add nothing to eith
 
 **Version 2.0.** Five statements of Chapter 3 were corrected against a parallel reviewer's essay written on the same commission: causal structure is a feature of the geometry and not manufactured by photons (§3.2); the surface of last scattering marks a transition in electromagnetic accessibility, not the first record of any kind (§3.3); radiative sustenance is not a monopoly (§3.4); cone structure, cosmological horizons and capacity bounds are three distinct limitations (§3.5); and the fifth office concerns the wider electromagnetic order, not a stream of real propagating photons (§3.6). Five constructs were adopted from that essay: the office-by-office correspondence with its blocked inferences (§4.3), the physical horizon against the ontological Horizon (§3.5), the neutrino boundary case (§4.5), the two objections of §4.7, and the common office as the conversion of separation into possible encounter (§§3.7, 8). The office-likeness thesis is shared between the two documents and arose in the author's working exchange rather than in two independent derivations; their agreement is accordingly not treated as corroboration **[I]**.
 
+
+**Edition 1.1.** Current Soul-mediated retention and plural-integration distinctions follow IV and BP-26, not an independent discovery here. The mixed case is hypothetical. RR supplies a transfer test, not evidence for Higher Light. LE is cited under its printed working identifier; IV calls that work Monograph V, a registry difference not settled here. Physical widening follows III and BP-09 with IV's contrary sentence disclosed (§6.3). These connections develop the study's original argument without a new postulate or measure.
+
 ---
 
 ## **References**
 
-BP-01 = *The Living Architecture of Reality*; BP-05 = *Architecture of a Living Cosmos*.
+BP-01 = *The Living Architecture of Reality*; BP-05 = *Architecture of a Living Cosmos*. I and III denote Triptych volumes; IV denotes Monograph IV; LE and RR identify the works listed below, not new registry assignments.
 
 **The corpus**
 
 1. Marom, A. (2026). *The Living Architecture of Reality: Informational Monism*. BP-01, Blueprint IM-BP-01. Cited for §§4.3–4.4, 7.3, 10.5–10.6, 12.3, 14.4, 15.3, 16.4, 18.5, 23.3, 30.3–30.4, 32.1–32.3, Appendices B and C.
 2. Marom, A. (2026). *Informational Monism: The Architecture of a Living Cosmos*. BP-05, Blueprint IM-BP-05.
 3. Marom, A. (2026). *The Theory of Informational Monism: Foundations and Integral Architecture*. BP-02, Blueprint IM-BP-02.
-4. Marom, A. (2026). *The Genealogy of Informational Monism: From Neutral Monism to the Informational Turn*. BP-08, Blueprint IM-BP-08. Cited for the attribution protocol and for Newman's objection as a standing objection of the corpus.
-5. Marom, A. (2026). *Toward the Full Theory of Informational Monism*. BP-09, Blueprint IM-BP-09. Cited for the separation of enabling from directive commitments.
+4. Marom, A. (2026). *The Genealogy of Informational Monism: From Neutral Monism to the Informational Turn*. BP-10, Blueprint IM-BP-10, Edition 1.1. Cited for the attribution protocol and for Newman's objection as a standing objection of the corpus.
+5. Marom, A. (2026). *Toward the Full Theory of Informational Monism*. BP-09, Blueprint IM-BP-09, Edition 1.1. Cited for enabling/directive distinctions and §9.3 concordance.
+
+
+5a. Marom, A. (2026). *Foundations of Informational Monism: Epistemology, Emergent Reality and Quantum Constraints*. Triptych I, Edition 2.2, §§8.3–8.4.
+
+5b. Marom, A. (2026). *Informational Monism and Modern Fundamental Physics*. Triptych III, title-page Edition 2.1, §19.1.
+
+5c. Marom, A. (2026). *The Dynamic Absolute and the Sovereign Monad*. Monograph IV, AM-IM-MONO-IV, title-page Edition 1.3, §§4.4, 6.4, 9.1, 10.1–10.2, 14.4, 15.1, 20.1–20.4.
+
+5d. Marom, A. (2026). *The Soul and Its Interfaces*. AM-IM-BP-26, Edition 1.5, §§2–4, 9.1–9.5, Definition 9.1.
+
+5e. Marom, A. (2026). *Light, Energy, and Gravitation in Informational Monism*. LE, IM-MONO-13/14, revised working Edition 1.1, §§17.1, 20.2, 20.4.
+
+5f. Marom, A. (2026). *Relational Reorganisation and Cosmic Participation: Conditions of Non-Reductive Synthesis in Informational Monism*. RR, Blueprint v1.4, §§6.1–6.3, 9.5.
 
 **Philosophical sources**
 

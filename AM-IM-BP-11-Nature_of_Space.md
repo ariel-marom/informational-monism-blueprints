@@ -1,4 +1,7 @@
 # **Fields, Geometry and the Ground of Space in Informational Monism**
+
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 ### **What a Field Is, What a Region Holds, and What an Informational Account of Space Must Satisfy**
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher  

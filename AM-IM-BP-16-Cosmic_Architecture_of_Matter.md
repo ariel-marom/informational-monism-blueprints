@@ -1,4 +1,7 @@
 # **The Cosmic Architecture of Matter**
+
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 ### **Astrophysical Organisation and Cosmic Sociality in Informational Monism**
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher  
