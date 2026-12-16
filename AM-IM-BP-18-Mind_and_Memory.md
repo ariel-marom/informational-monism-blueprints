@@ -1,5 +1,7 @@
 # Mind and Memory
 
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 ## Criteria, Ladder and Scale: From Records to Worlds in Informational Monism
 
 *Informational Monism · Blueprint IM-BP-18*

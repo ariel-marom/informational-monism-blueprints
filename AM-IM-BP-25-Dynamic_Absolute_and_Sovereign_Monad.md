@@ -1,4 +1,7 @@
 # The Dynamic Absolute and the Sovereign Monad
+
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 ### An Integral Foundation of Informational Monism: From Creative Purpose to One Actual World
 
 *Informational Monism · Blueprint IM-BP-25*

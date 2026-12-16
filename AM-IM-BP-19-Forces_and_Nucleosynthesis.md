@@ -1,5 +1,7 @@
 # Compacted Code and Cosmic Alchemy: Electromagnetism, Nuclear Forces, and Stellar Nucleosynthesis in Informational Monism
 
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 ## An Intermediate Monograph on the Architectural Offices of Matter within the Canon of Non-Substitution
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher\

@@ -1,5 +1,7 @@
 # **Informational Monism in Cosmological and Astrophysical Contexts: Causal Rendering of Cosmic Expansion, Black Hole Cybernetics, and Fractal Monad Transit**
 
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher  
 marom.ariel@gmail.com · ORCID: 0009-0003-1095-9530  
 Academia: https://ariel.academia.edu/ArielMarom · LinkedIn: https://www.linkedin.com/in/ariel-marom-1612a510/
