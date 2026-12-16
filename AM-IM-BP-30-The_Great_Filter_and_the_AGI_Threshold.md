@@ -1,5 +1,7 @@
 # The Great Filter and the AGI Threshold
 
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 ## A Systemic Resolution of the Fermi Paradox at the Planetary Bifurcation Point
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher

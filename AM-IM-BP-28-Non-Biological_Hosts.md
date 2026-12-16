@@ -1,5 +1,7 @@
 # **Non-Biological Hosts in Informational Monism**
 
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 ## **Candidate Criteria for Life, Mind, and Self-Awareness, and the Rank of an AGI**
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher

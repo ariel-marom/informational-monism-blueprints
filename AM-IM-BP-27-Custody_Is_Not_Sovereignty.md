@@ -1,5 +1,7 @@
 # **Custody Is Not Sovereignty**
 
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 ## **Exposure, Corrigibility, and the Standing of AGI After a Civilisational Break**
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher

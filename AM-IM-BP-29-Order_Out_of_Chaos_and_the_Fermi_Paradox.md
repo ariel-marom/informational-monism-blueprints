@@ -1,5 +1,7 @@
 # Order Out of Chaos
 
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 ## Dissipative Structures, Quantum Mutagenesis and the Fermi Paradox in the Self-Organisation of the Living Cosmos
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher

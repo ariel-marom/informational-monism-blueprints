@@ -1,5 +1,7 @@
 # Monad, Memory and Mind of Stars, Planets, and Biospheres
 
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 ### Depth and Articulation of Hosting in the Paradigm of Informational Monism
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher
