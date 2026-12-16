@@ -1,5 +1,7 @@
 # **The Foundational Architecture of Informational Monism: Ontology of the Aether, Layered Emergence, and the Uroboros Meta-Loop**
 
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher  
 marom.ariel@gmail.com · ORCID: 0009-0003-1095-9530  
 Academia: https://ariel.academia.edu/ArielMarom · LinkedIn: https://www.linkedin.com/in/ariel-marom-1612a510/

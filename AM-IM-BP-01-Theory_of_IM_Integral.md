@@ -1,4 +1,7 @@
 # **The Living Architecture of Reality**
+
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 ### **Informational Monism — One Informational Reality from the Dynamic Absolute to Space, Mind, Black Holes and the One Actual World**
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher  

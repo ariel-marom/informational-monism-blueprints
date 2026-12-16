@@ -1,4 +1,7 @@
 # **Strings, Holography, and the Multiverse: What Informational Monism Takes from Modern Physics, and What It Refuses**
+
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 ### **A Selective Constructive Bridge to Holographic String Theory and a Dialectical *Aufhebung* of Multiverse Proliferation**
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher  

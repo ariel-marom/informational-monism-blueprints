@@ -1,4 +1,7 @@
 # **Quantum Geometry and Quantum Gravity**
+
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 ### **What the Programmes Take as Given, What Gravity Does to Records, and Why Recovering Distances Is Not Recovering Gravitation**
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher  

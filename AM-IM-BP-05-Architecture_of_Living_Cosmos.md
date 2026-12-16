@@ -1,4 +1,7 @@
 # **Informational Monism: The Architecture of a Living Cosmos**
+
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 ### **From Holographic Boundary to Biological Agency**
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher  

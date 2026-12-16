@@ -1,4 +1,7 @@
 # **The Theory of Informational Monism**
+
+**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+
 ### **Foundations and Integral Architecture: From Informational Differentiation to Space, Agency and Meaning**
 
 **Ariel Marom** · Philosopher and Multidisciplinary Researcher  
