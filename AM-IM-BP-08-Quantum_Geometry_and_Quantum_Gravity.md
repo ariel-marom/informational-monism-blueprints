@@ -1,6 +1,6 @@
 # **Quantum Geometry and Quantum Gravity**
 
-**Corpus Release 2.4** · Blueprint series · final state of 14 December 2026
+**Corpus Release 2.4** · Blueprint series · state of 23 December 2026
 
 ### **What the Programmes Take as Given, What Gravity Does to Records, and Why Recovering Distances Is Not Recovering Gravitation**
 
@@ -8,9 +8,12 @@
 marom.ariel@gmail.com · ORCID: 0009-0003-1095-9530  
 Academia: https://ariel.academia.edu/ArielMarom · LinkedIn: https://www.linkedin.com/in/ariel-marom-1612a510/
 
-**Blueprint IM-BP-08** · Edition 1.0 · Corpus of Informational Monism — Blueprints  
+**Blueprint IM-BP-08** · Edition 1.1 · Corpus of Informational Monism — Blueprints  
+**Supersedes:** Edition 1.0 · state of 23 December 2026  
 **Foundational work of the Theory of Informational Monism**  
 **Registry:** IM-BP-00
+
+**Relation to Monograph VI.** *Quantum Geometry and Quantum Gravity: The Ground of Space*, `AM-IM-MONO-VI`, is a separate work of the corpus holding its own slot, and the two are not editions of one another. **Monograph VI governs** the record order, the complexity-resolved account of accessibility, the saturation argument, the two routes that survive the purity diagnostic, the recurrence limit on a retained invariant, the laboratory test of gravitationally induced entanglement together with the three commitments of the corpus that meet it, and the necessary conditions on an anti-saturation specification; none of those is treated here. On the questions this work does treat, the two state the same position and either may be cited. Where they are found to differ on any other matter, the registry decides which governs.
 
 <!-- DOI: pending -->
 
@@ -508,6 +511,10 @@ The result is stated at the level the primary record states it, and no formal te
 The dison network, on any reading that assigns each node a bounded number of links, **is a finite-valency graph**. So if such a network were to be obtained intrinsically from a sprinkling and were also required to be Lorentz invariant, the theorem says the combination is unavailable.
 
 What this does and does not establish must be said exactly. **It does not refute `Ax-05`.** The architecture does not derive its network from a sprinkling, and the theorem constrains a **route** rather than the postulate's content. What it establishes is that one obvious route is closed: an architecture that wished to inherit §6.3's good news — discreteness without symmetry breaking — by presenting its network as a sprinkled structure **cannot do so while keeping finite valency.** The point is that the two clauses of the theorem come together, and the corpus may not take the first and leave the second **[P]/[I]/[counter]**.
+
+**The reading the clause bites, and the reading the canon holds.** The sentence above turns on an architecture that assigns each node a bounded number of links, and the register does not take that reading. Extension slot `E-29` asks for a criterion under which a base of **unbounded valency** yields neighbourhoods and causal cones, and it is open **[Ax]**. On the register's own reading, therefore, the clause closes a route the corpus had not taken, and the architecture is not a finite-valency graph in the theorem's sense **[I]**.
+
+That is a narrower escape than it looks, and the narrowness is to be stated with it **[counter]**. The theorem's authors confine themselves to the finite-valency case and remark only that the result **may** extend to an amorphous lattice, which they do not treat; so what holds of a base of unbounded valency is not known, and the corpus may not read the absence of a theorem as the presence of a licence. Nor is unbounded valency a free good: a base whose valency is unbounded must still deliver the neighbourhoods that `E-29` asks for, and a structure in which a few nodes carry a great many links may fail to deliver them for reasons that have nothing to do with Lorentz invariance **[I]**.
 
 ### 6.4. Causal dynamical triangulations: what imposing causality does
 
@@ -1422,7 +1429,7 @@ Six existing entries are touched, and each is named by its register number again
 
 **E-25**, two levels at the floor — the selected invariant and the fine-grained state — open, with closure requiring a specification of the selected description and of its realisation within the unitary fine-grained account: **this is the entry this work advances furthest.** Chapters 15 and 16 supply the realisation side in part, by excluding one reading and exhibiting another, and the discipline any closure must satisfy. **The entry is not closed**: the selection rule and the correspondence remain, with the tolerance and domain to be declared if the correspondence is approximate.
 
-One entry is **named and declined**. **E-23**, the law-selection functional, whose closure condition includes a specification of the anti-saturation commitment, is the register home of the question of sustained capacity for further differentiation. **That question is outside this work's scope** and is noted so that a reader does not take its absence for neglect **[Ax]**.
+One entry is **not engaged here**. **E-23**, the law-selection functional, whose closure condition includes a specification of the anti-saturation commitment, is the register home of the question of sustained capacity for further differentiation. **That question is not engaged here**, and is noted so that a reader does not take its absence for neglect. Necessary conditions on such a specification are stated in the monograph edition of this work, at its Appendix D.3, which governs the question **[Ax]**.
 
 ### 18.3. Three levels of revision
 
@@ -1446,7 +1453,7 @@ Three were available in this work and declined at each opportunity, and listing 
 
 **That anything has been measured discrete.** Nothing has, by any method, at any scale.
 
-**Chapter result.** Six results at their grades: that gravity is quantisable as an effective theory and the problem is the ultraviolet; that eleven programmes retain more than they remove and agree on less than they appear to; that none answers the fourth question; that recovering distances is not recovering gravitation; that dison and graviton stand in a two-level relation and not an identity; and that the independent-sink reading of the reservoir is excluded while internal representation under global purity is exhibited. Register action: none, with **E-12** sharpened, **E-14** and **E-19** located, **E-11** met for this work's use, **E-20** touched and not advanced, **E-25** advanced furthest and not closed, and **E-23** named and declined. Three levels of revision, distinguished before any failure. And three sentences declined, of which the hardest to decline was the one about a convergence that the surveying review itself calls compelling when taken as a body.
+**Chapter result.** Six results at their grades: that gravity is quantisable as an effective theory and the problem is the ultraviolet; that eleven programmes retain more than they remove and agree on less than they appear to; that none answers the fourth question; that recovering distances is not recovering gravitation; that dison and graviton stand in a two-level relation and not an identity; and that the independent-sink reading of the reservoir is excluded while internal representation under global purity is exhibited. Register action: none, with **E-12** sharpened, **E-14** and **E-19** located, **E-11** met for this work's use, **E-20** touched and not advanced, **E-25** advanced furthest and not closed, and **E-23** not engaged here, its necessary conditions being stated in the monograph edition of this work. Three levels of revision, distinguished before any failure. And three sentences declined, of which the hardest to decline was the one about a convergence that the surveying review itself calls compelling when taken as a body.
 
 ---
 
@@ -1553,8 +1560,8 @@ Eleven programmes against the eight questions of Chapter 4, split into two table
 |:--|:--|:--|
 | **M1** | Physical structure depends on informational organisation, as dependence and not measurability | §§14.6, 17.1 |
 | **Ax-01** | The order of fundamentality in eleven positions — **Aether third**, basis materia eleventh | §§11.1, 17.1 |
-| **Ax-05** | The dison as the quantum of spatial relation; relational polarity; the discrete realisation and its stated failure condition | §§1.2, 3.4, 5.6, 10.1–10.4, 11.1–11.5, 17.3–17.4 |
-| **Ax-24a** | Time as cadence; expressly not a rate | §12.5 |
+| **Ax-05** | *The dison: minimal quantum of relational geometry*, generated by mitosis · canon §6.2. The dison as the quantum of spatial relation; relational polarity; the discrete realisation and its stated failure condition | §§1.2, 3.4, 5.6, 10.1–10.4, 11.1–11.5, 17.3–17.4 |
+| **Ax-27** | Meta-velocity: the cadence of time, expressly not a rate · canon §18.6 | §12.5 |
 | **Minimal Core** | The dependence claim, indifferent to the algebra's classification | §§14.6, 17.1 |
 | **Grade convention** | The five grades, the dagger, convergence not confirmation, one-way borrowing | Scope note; throughout |
 | **BP-07** | Strings, holography, AdS/CFT, the landscape and the multiverse — cited and bounded, not restated | §§7.6, 8.1, 14.2 |
@@ -1574,7 +1581,7 @@ Eleven programmes against the eight questions of Chapter 4, split into two table
 | **E-19** | The resource class R of fixity — declared, not specified | Open | **Located** (§11.5) |
 | **E-20** | Generalisation of holography to pre-metric relational structure | Asserted, not derived | **Touched, not advanced** (§14.6) |
 | **E-25** | Two levels at the floor: the selected invariant and the fine-grained state | Open | **Advanced furthest, not closed** (§§15.4, 16.6) |
-| **E-23** | The law-selection functional, whose closure includes a specification of the anti-saturation commitment | Open | **Named and declined** as outside scope (§18.2) |
+| **E-23** | The law-selection functional, whose closure includes a specification of the anti-saturation commitment | Open | **Not engaged here.** Necessary conditions on a specification are given in the monograph edition of this work, Appendix D.3, which governs the question |
 
 **A correction of record, stated without attribution of fault.** A study of this subject prepared independently, and supplied to the author for comparison, assigned obligations to **E-01**, **E-03**, **E-06**, **E-10**, **E-11** and **E-25**. Checked against the register: **E-01** is the relation of Aequilibrium and the Rainbow Field, **closed as identity**; **E-06** is the keystone of the Dynamic Absolute, **discharged by `Ax-45`**; **E-03** is the relation between the global rendering of extent and the passage across horizons, **answered qualitatively** by `Ax-20b`, with a quantitative form outstanding; **E-10** is the bridge of causal conductivity to the ontological track; and **E-11** is as stated above. **Only E-25 was correctly assigned** — and that study's own scope note had declared its identifiers to be functional labels rather than quotations from the register, so the discrepancy is a known limitation of that document and not a claim it made. It is recorded here because the corrected assignment is what this work uses, and because **E-25 being the one correct assignment is itself informative**: that entry's closure condition is exactly what Part V addresses.
 
@@ -1582,7 +1589,8 @@ Eleven programmes against the eight questions of Chapter 4, split into two table
 
 | Work | Version used |
 |:--|:--|
-| BP-01, *The Living Architecture of Reality* | **v1.1** — registers located at Appendices B, C.1, C.2 and D.3 |
+| *The Living Architecture of Reality* (IM-BP-01) | **Edition 2.0** — one of the two statements of the canon; registers located at Appendices B, C.1, C.2 and D.3 |
+| *General Theory of Informational Monism* | **Edition 2.5** — the Monograph, and the canon of record where the two statements differ |
 | *The Theory of Informational Monism*, integral article | **v5.5** |
 | *Fields, Geometry and the Ground of Space in Informational Monism* | **Edition 2.0** (BP-11), which supersedes Edition 1.1 of *Fields and Quantum Geometry*; the designations IM-BP-21 and BP-08 are retired as designations of that work |
 | *Strings, Holography, and the Multiverse* | **v2.0** (BP-07) |
@@ -1658,7 +1666,7 @@ The entry requires a specification of the selected description and of its realis
 
 **The corpus**
 
-1. Marom, A. (2026). *The Living Architecture of Reality: Informational Monism.* BP-01, Blueprint IM-BP-01. The principal anchor; the register verified at Appendix B.2 is its Appendix C.1.
+1. Marom, A. (2026). *The Living Architecture of Reality: Informational Monism.* BP-01, Blueprint IM-BP-01, **Edition 2.0**, and *General Theory of Informational Monism*, Monograph, **Edition 2.5**. The two statements of the canon, the Monograph being the **canon of record** where they differ; every axiom locus cited in this work stands at the same place in both. The register verified at Appendix B.2 is Appendix C.1 of the first.
 2. Marom, A. (2026). *The Theory of Informational Monism: Foundations and Integral Architecture.* BP-02, Blueprint IM-BP-02.
 3. Marom, A. (2026). *Strings, Holography, and the Multiverse: What Informational Monism Takes from Modern Physics, and What It Refuses.* BP-07, Blueprint IM-BP-07, authoritative for strings, holography, the landscape and the multiverse.
 4. Marom, A. (2026). *Fields, Geometry and the Ground of Space in Informational Monism.* BP-11, Blueprint IM-BP-11, authoritative for the algebraic account of a field and for the criterion a candidate informational ground of space must meet.
